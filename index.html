@@ -1,13 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en" style="--edge: 70px; --c0h: 102px; --bb: 126px;"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pieter Broekhoven</title>
 <meta name="description" content="Pieter Broekhoven — brand design leader in Amsterdam. Design direction and global consumer brand experience for Tommy Hilfiger, Calvin Klein and UNIQLO.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
   :root{
     --pad: 10vw;
@@ -60,6 +59,10 @@
   .captions{margin:clamp(90px,10vw,160px) 0 0;font-size:11.5px;line-height:1.4;text-align:justify;hyphens:auto}
   .captions b{font-weight:600;text-transform:uppercase}
 
+  /* ---------- progressive blur behind the docked bio ---------- */
+  .band{position:fixed;left:0;right:0;top:0;height:calc(var(--bb, 0px) + var(--edge, 70px));z-index:5;pointer-events:none}
+  .band div{position:absolute;inset:0}
+
   /* ---------- footer ---------- */
   footer{padding:20vh 0 40px;font-size:var(--bio);font-weight:500;line-height:1.15;letter-spacing:-.02em;max-width:1120px}
   footer p{margin:0 0 .45em}
@@ -80,7 +83,11 @@
 </head>
 <body>
 
-<div class="page" id="page"></div>
+<div class="band" id="band" aria-hidden="true"><div style="backdrop-filter:blur(0.84px);-webkit-backdrop-filter:blur(0.84px);mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px);-webkit-mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px)"></div><div style="backdrop-filter:blur(1.26px);-webkit-backdrop-filter:blur(1.26px);mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px);-webkit-mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px)"></div><div style="backdrop-filter:blur(1.68px);-webkit-backdrop-filter:blur(1.68px);mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px);-webkit-mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px)"></div><div style="backdrop-filter:blur(2.52px);-webkit-backdrop-filter:blur(2.52px);mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px);-webkit-mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px)"></div><div style="backdrop-filter:blur(3.36px);-webkit-backdrop-filter:blur(3.36px);mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px);-webkit-mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px)"></div><div style="backdrop-filter:blur(4.19px);-webkit-backdrop-filter:blur(4.19px);mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px);-webkit-mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px)"></div><div style="backdrop-filter:blur(5.03px);-webkit-backdrop-filter:blur(5.03px);mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px);-webkit-mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px)"></div><div style="backdrop-filter:blur(6.71px);-webkit-backdrop-filter:blur(6.71px);mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px);-webkit-mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px)"></div><div style="backdrop-filter:blur(8.39px);-webkit-backdrop-filter:blur(8.39px);mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px)"></div><div style="backdrop-filter:blur(10.07px);-webkit-backdrop-filter:blur(10.07px);mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px)"></div><div style="backdrop-filter:blur(11.74px);-webkit-backdrop-filter:blur(11.74px);mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px)"></div><div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,0.120) 30px,rgba(255,255,255,0.420) 65px,rgba(255,255,255,0.75) 100px)"></div></div>
+<div class="page" id="page"><p class="chunk" style="top: 24px; text-indent: 0px;"><a href="#">Pieter Broekhoven.</a> I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div><p class="chunk" style="text-indent: 726.941431px; top: 93px;"><span class="pill" aria-label="2021 to 2024">2021<i aria-hidden="true"></i>2024</span> At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.<span class="end"></span></p>
+          <section class="section" aria-label="Work 1"><div class="row first"><figure class="" style="grid-column:2 / span 4;margin-top:120px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg" alt="Calvin Klein Pride display in Düsseldorf" decoding="async" data-ph="Calvin Klein Pride, Düsseldorf" style="aspect-ratio:4/5;object-fit:cover"><figcaption>1</figcaption></figure><figure class="phone" style="grid-column:8 / span 4;margin-top:0px"><div class="frame"><div class="ph" style="aspect-ratio:9/19.5" role="img" aria-label="Placeholder: Partner Days"><span><b>IMAGE PLACEHOLDER</b>Seasonal partner day presentation (phone view)</span></div></div><figcaption>2</figcaption></figure></div><div class="row"><figure class="" style="grid-column:3 / span 8;margin-top:0px"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Placeholder: TH Global Brand Experience Guidelines"><span><b>IMAGE PLACEHOLDER</b>Tommy Hilfiger global seasonal guideline</span></div><figcaption>3</figcaption></figure></div><div class="row"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Placeholder: Tommy Hilfiger Windows"><span><b>IMAGE PLACEHOLDER</b>2D/3D seasonal window</span></div><figcaption>4</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:3/4" role="img" aria-label="Placeholder: TH &amp; CK EMEA Toolkits"><span><b>IMAGE PLACEHOLDER</b>Dual-brand EMEA retail toolkit</span></div><figcaption>5</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Fixture Activations"><span><b>IMAGE PLACEHOLDER</b>Fixture activation</span></div><figcaption>6</figcaption></figure></div><p class="captions" style="opacity: 1;">1. <b>Calvin Klein Pride, Düsseldorf</b> Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region. 2. <b>Partner Days</b> TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President. 3. <b>TH Global Brand Experience Guidelines</b> TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time. 4. <b>Tommy Hilfiger Windows</b> TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally. 5. <b>TH &amp; CK EMEA Toolkits</b> TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output. 6. <b>Fixture Activations</b> TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.</p></section><p class="chunk" style="text-indent: 178.424005px; top: 162px;"><span class="pill" aria-label="2018 to 2021">2018<i aria-hidden="true"></i>2021</span> At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.<span class="end"></span></p>
+          <section class="section" aria-label="Work 2"><div class="row first"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png" alt="Graphic design work for UNIQLO" loading="lazy" decoding="async" data-ph="UNIQLO In-store Messaging"><figcaption>7</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:1/1" role="img" aria-label="Placeholder: Three Store Openings"><span><b>IMAGE PLACEHOLDER</b>Store opening</span></div><figcaption>8</figcaption></figure><figure class="" style="grid-column:7 / span 5;margin-top:140px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg" alt="Local brand collaboration design" loading="lazy" decoding="async" data-ph="Local Brand Collaborations"><figcaption>9</figcaption></figure></div><div class="row"><figure class="" style="grid-column:4 / span 6;margin-top:0px"><div class="ph" style="aspect-ratio:3/2" role="img" aria-label="Placeholder: Window Concepts"><span><b>IMAGE PLACEHOLDER</b>Window concept</span></div><figcaption>10</figcaption></figure></div><p class="captions" style="opacity: 1;">7. <b>UNIQLO In-store Messaging</b> Window concepts and in-store communication for UNIQLO stores across the Benelux. 8. <b>Three Store Openings</b> TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people. 9. <b>Local Brand Collaborations</b> New local brand collaborations with Marketing across the Benelux, driving brand awareness. 10. <b>Window Concepts</b> TODO add image. Seasonal window concepts for Benelux stores.</p></section><p class="chunk" style="text-indent: 783.449609px; top: 196.5px;"><span class="pill" aria-label="2016 to 2018">2016<i aria-hidden="true"></i>2018</span> Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.<span class="end"></span></p>
+          <section class="section" aria-label="Work 3"><div class="row first"><figure class="" style="grid-column:3 / span 7;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png" alt="Ace &amp; Tate eyewear product design" loading="lazy" decoding="async" data-ph="Ace &amp; Tate Collections"><figcaption>11</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Technical Design"><span><b>IMAGE PLACEHOLDER</b>Technical drawing of a frame</span></div><figcaption>12</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/5" role="img" aria-label="Placeholder: Trend Research"><span><b>IMAGE PLACEHOLDER</b>Trend research board</span></div><figcaption>13</figcaption></figure></div><p class="captions" style="opacity: 1;">11. <b>Ace &amp; Tate Collections</b> Eyewear collection development from concept to production. 12. <b>Technical Design</b> TODO add image. Technical drawings and supplier coordination. 13. <b>Trend Research</b> TODO add image. Trend research feeding the main and seasonal collections.</p></section><footer><p>In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.</p><p><a href="https://pieters-new-portfolio.webflow.io/">Projects</a>, <a href="https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/">LinkedIn</a>, <a href="mailto:pieterbroekhoven@gmail.com">pieterbroekhoven@gmail.com</a></p></footer></div>
 
 <script>
 {
@@ -180,7 +187,7 @@ const layout = () => {
   let top = 24;
   chunks.forEach((c, i) => {
     if (i === 0) {
-      c.style.top = top + 'px'; c.style.textIndent = '0';
+      c.style.top = top + 'px'; c.style.textIndent = '0'; c._top = top;
       document.documentElement.style.setProperty('--c0h', c.offsetHeight + 'px');
       return;
     }
@@ -193,10 +200,46 @@ const layout = () => {
     let t = top + (lines - 1) * lh;                       // overlap the previous chunk's last line
     if (indent > pr.width - fs * 6) { indent = 0; t += lh; }  // no room: start on a new line
     c.style.textIndent = indent + 'px';
-    c.style.top = t + 'px';
+    c.style.top = t + 'px'; c._top = t;
     top = t;
   });
 };
+
+/* ---------- progressive blur behind the docked bio ----------
+   Chosen settings: {"edge":70,"ramp":100,"blur":20.5,"layers":11,"wash":75,"overlap":3}
+   Many gentle backdrop-blur layers whose fade-ins overlap, so the blur builds evenly.
+   It begins EDGE px below the last docked line and reaches full strength RAMP px above that. */
+const BLUR = { edge: 70, ramp: 100, blur: 20.5, layers: 11, wash: 75, overlap: 3 };
+const band = document.getElementById('band');
+{
+  const CURVE = [0.5, 0.75, 1, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16].slice(0, BLUR.layers);
+  const k = BLUR.blur / Math.sqrt(CURVE.reduce((s, b) => s + b * b, 0));
+  const N = CURVE.length, R = BLUR.ramp, w = BLUR.wash / 100;
+  document.documentElement.style.setProperty('--edge', BLUR.edge + 'px');
+  band.innerHTML = CURVE.map((b, i) => {
+    const from = R * i / N, to = Math.min(R, R * (i + BLUR.overlap) / N);
+    const m = `linear-gradient(to top,transparent ${from.toFixed(1)}px,#000 ${to.toFixed(1)}px)`;
+    const f = `blur(${(b * k).toFixed(2)}px)`;
+    return `<div style="backdrop-filter:${f};-webkit-backdrop-filter:${f};mask-image:${m};-webkit-mask-image:${m}"></div>`;
+  }).join('') +
+  `<div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,${(w * .16).toFixed(3)}) ${R * .3}px,rgba(255,255,255,${(w * .56).toFixed(3)}) ${R * .65}px,rgba(255,255,255,${w}) ${R}px)"></div>`;
+}
+
+/* track the bottom of the docked bio; fade captions out before they reach it */
+const caps = [...page.querySelectorAll('.captions')];
+let ticking = false;
+const track = () => {
+  ticking = false;
+  let bb = 0;
+  chunks.forEach(c => { const r = c.getBoundingClientRect(); if (r.top <= c._top + 1.5) bb = Math.max(bb, r.bottom); });
+  document.documentElement.style.setProperty('--bb', bb + 'px');
+  caps.forEach(c => {
+    const t = c.getBoundingClientRect().top;
+    c.style.opacity = Math.min(1, Math.max(0, (t - bb - 10) / 90));
+  });
+};
+const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(track); } };
+addEventListener('scroll', onScroll, { passive: true });
 
 /* fade images in */
 const figObs = new IntersectionObserver(entries => entries.forEach(en => {
@@ -205,10 +248,882 @@ const figObs = new IntersectionObserver(entries => entries.forEach(en => {
 page.querySelectorAll('figure').forEach(f => figObs.observe(f));
 
 let rz;
-addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(layout); });
-(document.fonts ? document.fonts.ready : Promise.resolve()).then(layout);
-layout();
+addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(() => { layout(); track(); }); });
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { layout(); track(); });
+layout(); track();
 }
 </script>
+
+
+</body></html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pieter Broekhoven</title>
+<meta name="description" content="Pieter Broekhoven — brand design leader in Amsterdam. Design direction and global consumer brand experience for Tommy Hilfiger, Calvin Klein and UNIQLO.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pad: 10vw;
+    --bio: clamp(20px, 2.07vw, 30px);
+    --c0h: 200px;            /* height of the first bio chunk, set by JS */
+    --ink:#000; --bg:#fff; --ph:#efefec; --muted:#8a8a86;
+  }
+  *{box-sizing:border-box;min-width:0}
+  html,body{margin:0;background:var(--bg);color:var(--ink)}
+  body{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+  a:hover,a:focus-visible{text-decoration-thickness:2px;outline:none}
+
+  .page{padding:0 var(--pad)}
+
+  /* ---------- bio chunks ----------
+     Each era's text is its own sticky block in the page flow. It scrolls up
+     with the gallery and docks exactly at the end of the text above it
+     (JS sets its `top` and first-line `text-indent`), so the paragraph
+     appears to grow as you scroll. */
+  .chunk{position:sticky;z-index:10;margin:0;max-width:1120px;pointer-events:none;
+         font-size:var(--bio);font-weight:500;line-height:1.15;letter-spacing:-.02em}
+  .chunk a{pointer-events:auto}
+  .chunk:first-child{padding-top:0;margin-top:24px}
+  .end{display:inline}
+
+  .pill{display:inline-flex;align-items:center;gap:.45em;vertical-align:.18em;
+        background:#000;color:#fff;border-radius:999px;padding:.26em .75em;
+        font-size:.44em;line-height:1;font-weight:500;letter-spacing:0;white-space:nowrap;text-indent:0}
+  .pill i{display:inline-block;width:2.2em;height:1px;background:#fff}
+
+  /* ---------- gallery ---------- */
+  .section{padding-bottom:35vh}
+  .row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start;margin-top:clamp(110px,14vw,220px)}
+  .row.first{margin-top:clamp(70px,8vw,120px)}
+  /* opening: only the intro on a white page; the first dated line waits ~70% down */
+  .lead-gap{height:max(80px, calc(70vh - var(--c0h) - 24px))}
+  .section:first-of-type .row.first{margin-top:max(160px, 26vh)}
+  figure{margin:0;opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+  figure.in{opacity:1;transform:none}
+  figure img,.ph{display:block;width:100%;height:auto}
+  figcaption{font-size:11px;font-weight:400;margin-top:8px;line-height:1}
+  .ph{background:var(--ph);display:flex;align-items:center;justify-content:center;text-align:center;
+      padding:1.5em;font-size:12px;line-height:1.35;color:var(--muted)}
+  .ph b{display:block;color:#555;font-weight:600;margin-bottom:.3em;font-size:10px;letter-spacing:.02em}
+
+  .phone .frame{border:9px solid #111;border-radius:38px;overflow:hidden;background:#fff;box-shadow:0 0 0 2px #c9a3ae}
+  .phone .frame img,.phone .frame .ph{aspect-ratio:9/19.5;object-fit:cover}
+
+  .captions{margin:clamp(90px,10vw,160px) 0 0;font-size:11.5px;line-height:1.4;text-align:justify;hyphens:auto}
+  .captions b{font-weight:600;text-transform:uppercase}
+
+  /* ---------- progressive blur behind the docked bio ---------- */
+  .band{position:fixed;left:0;right:0;top:0;height:calc(var(--bb, 0px) + var(--edge, 70px));z-index:5;pointer-events:none}
+  .band div{position:absolute;inset:0}
+
+  /* ---------- footer ---------- */
+  footer{padding:20vh 0 40px;font-size:var(--bio);font-weight:500;line-height:1.15;letter-spacing:-.02em;max-width:1120px}
+  footer p{margin:0 0 .45em}
+
+  @media (max-width:800px){
+    :root{--bio:17px;--pad:20px}
+    .row{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;margin-top:80px}
+    .row figure{grid-column:1 / -1 !important;margin-top:0 !important}
+    .row figure.small{grid-column:auto !important}
+    .row figure.phone{grid-column:1 / span 1 !important}
+    .section{padding-bottom:25vh}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important}
+    figure{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="band" id="band" aria-hidden="true"><div style="backdrop-filter:blur(0.84px);-webkit-backdrop-filter:blur(0.84px);mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px);-webkit-mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px)"></div><div style="backdrop-filter:blur(1.26px);-webkit-backdrop-filter:blur(1.26px);mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px);-webkit-mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px)"></div><div style="backdrop-filter:blur(1.68px);-webkit-backdrop-filter:blur(1.68px);mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px);-webkit-mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px)"></div><div style="backdrop-filter:blur(2.52px);-webkit-backdrop-filter:blur(2.52px);mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px);-webkit-mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px)"></div><div style="backdrop-filter:blur(3.36px);-webkit-backdrop-filter:blur(3.36px);mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px);-webkit-mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px)"></div><div style="backdrop-filter:blur(4.19px);-webkit-backdrop-filter:blur(4.19px);mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px);-webkit-mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px)"></div><div style="backdrop-filter:blur(5.03px);-webkit-backdrop-filter:blur(5.03px);mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px);-webkit-mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px)"></div><div style="backdrop-filter:blur(6.71px);-webkit-backdrop-filter:blur(6.71px);mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px);-webkit-mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px)"></div><div style="backdrop-filter:blur(8.39px);-webkit-backdrop-filter:blur(8.39px);mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px)"></div><div style="backdrop-filter:blur(10.07px);-webkit-backdrop-filter:blur(10.07px);mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px)"></div><div style="backdrop-filter:blur(11.74px);-webkit-backdrop-filter:blur(11.74px);mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px)"></div><div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,0.120) 30px,rgba(255,255,255,0.420) 65px,rgba(255,255,255,0.75) 100px)"></div></div>
+<div class="page" id="page"><p class="chunk" style="top: 24px; text-indent: 0px;"><a href="#">Pieter Broekhoven.</a> I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div><p class="chunk" style="text-indent: 726.941431px; top: 93px;"><span class="pill" aria-label="2021 to 2024">2021<i aria-hidden="true"></i>2024</span> At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.<span class="end"></span></p>
+          <section class="section" aria-label="Work 1"><div class="row first"><figure class="" style="grid-column:2 / span 4;margin-top:120px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg" alt="Calvin Klein Pride display in Düsseldorf" decoding="async" data-ph="Calvin Klein Pride, Düsseldorf" style="aspect-ratio:4/5;object-fit:cover"><figcaption>1</figcaption></figure><figure class="phone" style="grid-column:8 / span 4;margin-top:0px"><div class="frame"><div class="ph" style="aspect-ratio:9/19.5" role="img" aria-label="Placeholder: Partner Days"><span><b>IMAGE PLACEHOLDER</b>Seasonal partner day presentation (phone view)</span></div></div><figcaption>2</figcaption></figure></div><div class="row"><figure class="" style="grid-column:3 / span 8;margin-top:0px"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Placeholder: TH Global Brand Experience Guidelines"><span><b>IMAGE PLACEHOLDER</b>Tommy Hilfiger global seasonal guideline</span></div><figcaption>3</figcaption></figure></div><div class="row"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Placeholder: Tommy Hilfiger Windows"><span><b>IMAGE PLACEHOLDER</b>2D/3D seasonal window</span></div><figcaption>4</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:3/4" role="img" aria-label="Placeholder: TH &amp; CK EMEA Toolkits"><span><b>IMAGE PLACEHOLDER</b>Dual-brand EMEA retail toolkit</span></div><figcaption>5</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Fixture Activations"><span><b>IMAGE PLACEHOLDER</b>Fixture activation</span></div><figcaption>6</figcaption></figure></div><p class="captions" style="opacity: 1;">1. <b>Calvin Klein Pride, Düsseldorf</b> Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region. 2. <b>Partner Days</b> TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President. 3. <b>TH Global Brand Experience Guidelines</b> TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time. 4. <b>Tommy Hilfiger Windows</b> TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally. 5. <b>TH &amp; CK EMEA Toolkits</b> TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output. 6. <b>Fixture Activations</b> TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.</p></section><p class="chunk" style="text-indent: 178.424005px; top: 162px;"><span class="pill" aria-label="2018 to 2021">2018<i aria-hidden="true"></i>2021</span> At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.<span class="end"></span></p>
+          <section class="section" aria-label="Work 2"><div class="row first"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png" alt="Graphic design work for UNIQLO" loading="lazy" decoding="async" data-ph="UNIQLO In-store Messaging"><figcaption>7</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:1/1" role="img" aria-label="Placeholder: Three Store Openings"><span><b>IMAGE PLACEHOLDER</b>Store opening</span></div><figcaption>8</figcaption></figure><figure class="" style="grid-column:7 / span 5;margin-top:140px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg" alt="Local brand collaboration design" loading="lazy" decoding="async" data-ph="Local Brand Collaborations"><figcaption>9</figcaption></figure></div><div class="row"><figure class="" style="grid-column:4 / span 6;margin-top:0px"><div class="ph" style="aspect-ratio:3/2" role="img" aria-label="Placeholder: Window Concepts"><span><b>IMAGE PLACEHOLDER</b>Window concept</span></div><figcaption>10</figcaption></figure></div><p class="captions" style="opacity: 1;">7. <b>UNIQLO In-store Messaging</b> Window concepts and in-store communication for UNIQLO stores across the Benelux. 8. <b>Three Store Openings</b> TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people. 9. <b>Local Brand Collaborations</b> New local brand collaborations with Marketing across the Benelux, driving brand awareness. 10. <b>Window Concepts</b> TODO add image. Seasonal window concepts for Benelux stores.</p></section><p class="chunk" style="text-indent: 783.449609px; top: 196.5px;"><span class="pill" aria-label="2016 to 2018">2016<i aria-hidden="true"></i>2018</span> Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.<span class="end"></span></p>
+          <section class="section" aria-label="Work 3"><div class="row first"><figure class="" style="grid-column:3 / span 7;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png" alt="Ace &amp; Tate eyewear product design" loading="lazy" decoding="async" data-ph="Ace &amp; Tate Collections"><figcaption>11</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Technical Design"><span><b>IMAGE PLACEHOLDER</b>Technical drawing of a frame</span></div><figcaption>12</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/5" role="img" aria-label="Placeholder: Trend Research"><span><b>IMAGE PLACEHOLDER</b>Trend research board</span></div><figcaption>13</figcaption></figure></div><p class="captions" style="opacity: 1;">11. <b>Ace &amp; Tate Collections</b> Eyewear collection development from concept to production. 12. <b>Technical Design</b> TODO add image. Technical drawings and supplier coordination. 13. <b>Trend Research</b> TODO add image. Trend research feeding the main and seasonal collections.</p></section><footer><p>In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.</p><p><a href="https://pieters-new-portfolio.webflow.io/">Projects</a>, <a href="https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/">LinkedIn</a>, <a href="mailto:pieterbroekhoven@gmail.com">pieterbroekhoven@gmail.com</a></p></footer></div>
+
+<script>
+{
+/* =====================================================================
+   CONTENT — edit everything here.
+   Placeholders to replace are marked "TODO" (they show as grey tiles).
+   ===================================================================== */
+const CDN = "https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/";
+
+const SITE = {
+  name: "Pieter Broekhoven",
+  nameHref: "#",
+  // opening sentence: the only text on screen when the page loads
+  intro: `I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.`,
+  closing: "In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.",
+  links: [
+    { label: "Projects", href: "https://pieters-new-portfolio.webflow.io/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/" },
+    { label: "pieterbroekhoven@gmail.com", href: "mailto:pieterbroekhoven@gmail.com" }
+  ]
+};
+
+/* Each era = one chunk of the bio + one gallery section.
+   Item fields: src (image URL) OR ph (placeholder text), title + text (caption),
+   col (grid-column on 12 cols), dy (px pushed down), ratio (placeholder
+   aspect-ratio), phone (phone frame), small (pairs up on mobile). */
+const ERAS = [
+  {
+    // first chunk: intro (current role) + first dated sentence
+    html: `{2021|2024} At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.`,
+    rows: [
+      // first images after the first line docks: portrait photo left (lower), tall phone right
+      [ { src: CDN+"62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg", alt:"Calvin Klein Pride display in Düsseldorf", title:"Calvin Klein Pride, Düsseldorf", text:"Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region.", col:"2 / span 4", ratio:"4/5", cover:true, dy:120 },
+        { ph:"Seasonal partner day presentation (phone view)", title:"Partner Days", text:"TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President.", col:"8 / span 4", phone:true } ],
+      // then one wide image centred below
+      [ { ph:"Tommy Hilfiger global seasonal guideline", title:"TH Global Brand Experience Guidelines", text:"TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time.", col:"3 / span 8", ratio:"16/10" } ],
+      [ { ph:"2D/3D seasonal window", title:"Tommy Hilfiger Windows", text:"TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally.", col:"2 / span 10", ratio:"16/9" } ],
+      [ { ph:"Dual-brand EMEA retail toolkit", title:"TH & CK EMEA Toolkits", text:"TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output.", col:"2 / span 4", ratio:"3/4", small:true },
+        { ph:"Fixture activation", title:"Fixture Activations", text:"TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.", col:"7 / span 5", ratio:"4/3", dy:160, small:true } ]
+    ]
+  },
+  {
+    html: `{2018|2021} At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.`,
+    rows: [
+      [ { src: CDN+"6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png", alt:"Graphic design work for UNIQLO", title:"UNIQLO In-store Messaging", text:"Window concepts and in-store communication for UNIQLO stores across the Benelux.", col:"2 / span 10" } ],
+      [ { ph:"Store opening", title:"Three Store Openings", text:"TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people.", col:"2 / span 4", ratio:"1/1", small:true },
+        { src: CDN+"6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg", alt:"Local brand collaboration design", title:"Local Brand Collaborations", text:"New local brand collaborations with Marketing across the Benelux, driving brand awareness.", col:"7 / span 5", dy:140 } ],
+      [ { ph:"Window concept", title:"Window Concepts", text:"TODO add image. Seasonal window concepts for Benelux stores.", col:"4 / span 6", ratio:"3/2" } ]
+    ]
+  },
+  {
+    html: `{2016|2018} Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.`,
+    rows: [
+      [ { src: CDN+"6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png", alt:"Ace & Tate eyewear product design", title:"Ace & Tate Collections", text:"Eyewear collection development from concept to production.", col:"3 / span 7" } ],
+      [ { ph:"Technical drawing of a frame", title:"Technical Design", text:"TODO add image. Technical drawings and supplier coordination.", col:"2 / span 4", ratio:"4/3", small:true },
+        { ph:"Trend research board", title:"Trend Research", text:"TODO add image. Trend research feeding the main and seasonal collections.", col:"7 / span 5", ratio:"4/5", dy:160, small:true } ]
+    ]
+  }
+];
+
+/* ===================================================================== */
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pill = (a, b) => `<span class="pill" aria-label="${a} to ${b}">${a}<i aria-hidden="true"></i>${b}</span>`;
+const withPills = html => html.replace(/\{(\w+)\|(\w+)\}/g, (_, a, b) => pill(esc(a), esc(b)));
+
+let n = 0;
+const page = document.getElementById('page');
+page.innerHTML = ERAS.map((e, i) => {
+  const caps = [];
+  const rows = e.rows.map((row, r) => `<div class="row${r === 0 ? ' first' : ''}">${row.map(it => {
+    n++;
+    caps.push(`${n}. <b>${esc(it.title)}</b> ${esc(it.text)}`);
+    const media = it.src
+      ? `<img src="${esc(it.src)}" alt="${esc(it.alt || it.title)}" ${n > 2 ? 'loading="lazy" ' : ''}decoding="async" data-ph="${esc(it.title)}"${it.cover ? ` style="aspect-ratio:${it.ratio};object-fit:cover"` : ''}>`
+      : `<div class="ph" style="aspect-ratio:${it.ratio || '9/19.5'}" role="img" aria-label="Placeholder: ${esc(it.title)}"><span><b>IMAGE PLACEHOLDER</b>${it.ph}</span></div>`;
+    const cls = [it.phone ? 'phone' : '', it.small ? 'small' : ''].join(' ').trim();
+    return `<figure class="${cls}" style="grid-column:${it.col};margin-top:${it.dy || 0}px">${it.phone ? `<div class="frame">${media}</div>` : media}<figcaption>${n}</figcaption></figure>`;
+  }).join('')}</div>`).join('');
+  const lead = i === 0
+    ? `<p class="chunk"><a href="${esc(SITE.nameHref)}">${esc(SITE.name)}.</a> ${SITE.intro}<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div>`
+    : '';
+  return `${lead}<p class="chunk">${withPills(e.html)}<span class="end"></span></p>
+          <section class="section" aria-label="Work ${i + 1}">${rows}<p class="captions">${caps.join(' ')}</p></section>`;
+}).join('') + `<footer><p>${esc(SITE.closing)}</p><p>${SITE.links.map(l => `<a href="${esc(l.href)}">${esc(l.label)}</a>`).join(', ')}</p></footer>`;
+
+/* broken remote image -> placeholder tile */
+page.querySelectorAll('img').forEach(img => img.addEventListener('error', () => {
+  const d = document.createElement('div');
+  d.className = 'ph'; d.style.aspectRatio = '4/3';
+  d.innerHTML = `<span><b>IMAGE PLACEHOLDER</b>${img.dataset.ph}</span>`;
+  img.replaceWith(d);
+}, { once: true }));
+
+/* dock each chunk at the end of the one before it */
+const chunks = [...page.querySelectorAll('.chunk')];
+const layout = () => {
+  let top = 24;
+  chunks.forEach((c, i) => {
+    if (i === 0) {
+      c.style.top = top + 'px'; c.style.textIndent = '0'; c._top = top;
+      document.documentElement.style.setProperty('--c0h', c.offsetHeight + 'px');
+      return;
+    }
+    const prev = chunks[i - 1];
+    const cs = getComputedStyle(prev);
+    const lh = parseFloat(cs.lineHeight), fs = parseFloat(cs.fontSize);
+    const pr = prev.getBoundingClientRect(), er = prev.querySelector('.end').getBoundingClientRect();
+    let indent = er.left - pr.left + fs * 0.27;          // one word-space after the last word
+    const lines = Math.max(1, Math.round(prev.offsetHeight / lh));
+    let t = top + (lines - 1) * lh;                       // overlap the previous chunk's last line
+    if (indent > pr.width - fs * 6) { indent = 0; t += lh; }  // no room: start on a new line
+    c.style.textIndent = indent + 'px';
+    c.style.top = t + 'px'; c._top = t;
+    top = t;
+  });
+};
+
+/* ---------- progressive blur behind the docked bio ----------
+   Chosen settings: {"edge":70,"ramp":100,"blur":20.5,"layers":11,"wash":75,"overlap":3}
+   Many gentle backdrop-blur layers whose fade-ins overlap, so the blur builds evenly.
+   It begins EDGE px below the last docked line and reaches full strength RAMP px above that. */
+const BLUR = { edge: 70, ramp: 100, blur: 20.5, layers: 11, wash: 75, overlap: 3 };
+const band = document.getElementById('band');
+{
+  const CURVE = [0.5, 0.75, 1, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16].slice(0, BLUR.layers);
+  const k = BLUR.blur / Math.sqrt(CURVE.reduce((s, b) => s + b * b, 0));
+  const N = CURVE.length, R = BLUR.ramp, w = BLUR.wash / 100;
+  document.documentElement.style.setProperty('--edge', BLUR.edge + 'px');
+  band.innerHTML = CURVE.map((b, i) => {
+    const from = R * i / N, to = Math.min(R, R * (i + BLUR.overlap) / N);
+    const m = `linear-gradient(to top,transparent ${from.toFixed(1)}px,#000 ${to.toFixed(1)}px)`;
+    const f = `blur(${(b * k).toFixed(2)}px)`;
+    return `<div style="backdrop-filter:${f};-webkit-backdrop-filter:${f};mask-image:${m};-webkit-mask-image:${m}"></div>`;
+  }).join('') +
+  `<div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,${(w * .16).toFixed(3)}) ${R * .3}px,rgba(255,255,255,${(w * .56).toFixed(3)}) ${R * .65}px,rgba(255,255,255,${w}) ${R}px)"></div>`;
+}
+
+/* track the bottom of the docked bio; fade captions out before they reach it */
+const caps = [...page.querySelectorAll('.captions')];
+let ticking = false;
+const track = () => {
+  ticking = false;
+  let bb = 0;
+  chunks.forEach(c => { const r = c.getBoundingClientRect(); if (r.top <= c._top + 1.5) bb = Math.max(bb, r.bottom); });
+  document.documentElement.style.setProperty('--bb', bb + 'px');
+  caps.forEach(c => {
+    const t = c.getBoundingClientRect().top;
+    c.style.opacity = Math.min(1, Math.max(0, (t - bb - 10) / 90));
+  });
+};
+const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(track); } };
+addEventListener('scroll', onScroll, { passive: true });
+
+/* fade images in */
+const figObs = new IntersectionObserver(entries => entries.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); figObs.unobserve(en.target); }
+}), { rootMargin: '0px 0px -8% 0px' });
+page.querySelectorAll('figure').forEach(f => figObs.observe(f));
+
+let rz;
+addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(() => { layout(); track(); }); });
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { layout(); track(); });
+layout(); track();
+}
+</script>
+
+
 </body>
-</html>
+<div class="band" id="band" aria-hidden="true"><div style="backdrop-filter:blur(0.84px);-webkit-backdrop-filter:blur(0.84px);mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px);-webkit-mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px)"></div><div style="backdrop-filter:blur(1.26px);-webkit-backdrop-filter:blur(1.26px);mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px);-webkit-mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px)"></div><div style="backdrop-filter:blur(1.68px);-webkit-backdrop-filter:blur(1.68px);mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px);-webkit-mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px)"></div><div style="backdrop-filter:blur(2.52px);-webkit-backdrop-filter:blur(2.52px);mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px);-webkit-mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px)"></div><div style="backdrop-filter:blur(3.36px);-webkit-backdrop-filter:blur(3.36px);mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px);-webkit-mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px)"></div><div style="backdrop-filter:blur(4.19px);-webkit-backdrop-filter:blur(4.19px);mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px);-webkit-mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px)"></div><div style="backdrop-filter:blur(5.03px);-webkit-backdrop-filter:blur(5.03px);mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px);-webkit-mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px)"></div><div style="backdrop-filter:blur(6.71px);-webkit-backdrop-filter:blur(6.71px);mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px);-webkit-mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px)"></div><div style="backdrop-filter:blur(8.39px);-webkit-backdrop-filter:blur(8.39px);mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px)"></div><div style="backdrop-filter:blur(10.07px);-webkit-backdrop-filter:blur(10.07px);mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px)"></div><div style="backdrop-filter:blur(11.74px);-webkit-backdrop-filter:blur(11.74px);mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px)"></div><div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,0.120) 30px,rgba(255,255,255,0.420) 65px,rgba(255,255,255,0.75) 100px)"></div></div>
+<div class="page" id="page"><p class="chunk" style="top: 24px; text-indent: 0px;"><a href="#">Pieter Broekhoven.</a> I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div><p class="chunk" style="text-indent: 726.941431px; top: 93px;"><span class="pill" aria-label="2021 to 2024">2021<i aria-hidden="true"></i>2024</span> At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.<span class="end"></span></p>
+          <section class="section" aria-label="Work 1"><div class="row first"><figure class="" style="grid-column:2 / span 4;margin-top:120px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg" alt="Calvin Klein Pride display in Düsseldorf" decoding="async" data-ph="Calvin Klein Pride, Düsseldorf" style="aspect-ratio:4/5;object-fit:cover"><figcaption>1</figcaption></figure><figure class="phone" style="grid-column:8 / span 4;margin-top:0px"><div class="frame"><div class="ph" style="aspect-ratio:9/19.5" role="img" aria-label="Placeholder: Partner Days"><span><b>IMAGE PLACEHOLDER</b>Seasonal partner day presentation (phone view)</span></div></div><figcaption>2</figcaption></figure></div><div class="row"><figure class="" style="grid-column:3 / span 8;margin-top:0px"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Placeholder: TH Global Brand Experience Guidelines"><span><b>IMAGE PLACEHOLDER</b>Tommy Hilfiger global seasonal guideline</span></div><figcaption>3</figcaption></figure></div><div class="row"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Placeholder: Tommy Hilfiger Windows"><span><b>IMAGE PLACEHOLDER</b>2D/3D seasonal window</span></div><figcaption>4</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:3/4" role="img" aria-label="Placeholder: TH &amp; CK EMEA Toolkits"><span><b>IMAGE PLACEHOLDER</b>Dual-brand EMEA retail toolkit</span></div><figcaption>5</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Fixture Activations"><span><b>IMAGE PLACEHOLDER</b>Fixture activation</span></div><figcaption>6</figcaption></figure></div><p class="captions" style="opacity: 1;">1. <b>Calvin Klein Pride, Düsseldorf</b> Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region. 2. <b>Partner Days</b> TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President. 3. <b>TH Global Brand Experience Guidelines</b> TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time. 4. <b>Tommy Hilfiger Windows</b> TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally. 5. <b>TH &amp; CK EMEA Toolkits</b> TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output. 6. <b>Fixture Activations</b> TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.</p></section><p class="chunk" style="text-indent: 178.424005px; top: 162px;"><span class="pill" aria-label="2018 to 2021">2018<i aria-hidden="true"></i>2021</span> At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.<span class="end"></span></p>
+          <section class="section" aria-label="Work 2"><div class="row first"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png" alt="Graphic design work for UNIQLO" loading="lazy" decoding="async" data-ph="UNIQLO In-store Messaging"><figcaption>7</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:1/1" role="img" aria-label="Placeholder: Three Store Openings"><span><b>IMAGE PLACEHOLDER</b>Store opening</span></div><figcaption>8</figcaption></figure><figure class="" style="grid-column:7 / span 5;margin-top:140px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg" alt="Local brand collaboration design" loading="lazy" decoding="async" data-ph="Local Brand Collaborations"><figcaption>9</figcaption></figure></div><div class="row"><figure class="" style="grid-column:4 / span 6;margin-top:0px"><div class="ph" style="aspect-ratio:3/2" role="img" aria-label="Placeholder: Window Concepts"><span><b>IMAGE PLACEHOLDER</b>Window concept</span></div><figcaption>10</figcaption></figure></div><p class="captions" style="opacity: 1;">7. <b>UNIQLO In-store Messaging</b> Window concepts and in-store communication for UNIQLO stores across the Benelux. 8. <b>Three Store Openings</b> TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people. 9. <b>Local Brand Collaborations</b> New local brand collaborations with Marketing across the Benelux, driving brand awareness. 10. <b>Window Concepts</b> TODO add image. Seasonal window concepts for Benelux stores.</p></section><p class="chunk" style="text-indent: 783.449609px; top: 196.5px;"><span class="pill" aria-label="2016 to 2018">2016<i aria-hidden="true"></i>2018</span> Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.<span class="end"></span></p>
+          <section class="section" aria-label="Work 3"><div class="row first"><figure class="" style="grid-column:3 / span 7;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png" alt="Ace &amp; Tate eyewear product design" loading="lazy" decoding="async" data-ph="Ace &amp; Tate Collections"><figcaption>11</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Technical Design"><span><b>IMAGE PLACEHOLDER</b>Technical drawing of a frame</span></div><figcaption>12</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/5" role="img" aria-label="Placeholder: Trend Research"><span><b>IMAGE PLACEHOLDER</b>Trend research board</span></div><figcaption>13</figcaption></figure></div><p class="captions" style="opacity: 1;">11. <b>Ace &amp; Tate Collections</b> Eyewear collection development from concept to production. 12. <b>Technical Design</b> TODO add image. Technical drawings and supplier coordination. 13. <b>Trend Research</b> TODO add image. Trend research feeding the main and seasonal collections.</p></section><footer><p>In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.</p><p><a href="https://pieters-new-portfolio.webflow.io/">Projects</a>, <a href="https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/">LinkedIn</a>, <a href="mailto:pieterbroekhoven@gmail.com">pieterbroekhoven@gmail.com</a></p></footer></div>
+<p class="chunk" style="top: 24px; text-indent: 0px;"><a href="#">Pieter Broekhoven.</a> I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.<span class="end"></span></p>
+<div class="lead-gap" aria-hidden="true"></div>
+<p class="chunk" style="text-indent: 726.941431px; top: 93px;"><span class="pill" aria-label="2021 to 2024">2021<i aria-hidden="true"></i>2024</span> At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.<span class="end"></span></p>
+<section class="section" aria-label="Work 1"><div class="row first"><figure class="" style="grid-column:2 / span 4;margin-top:120px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg" alt="Calvin Klein Pride display in Düsseldorf" decoding="async" data-ph="Calvin Klein Pride, Düsseldorf" style="aspect-ratio:4/5;object-fit:cover"><figcaption>1</figcaption></figure><figure class="phone" style="grid-column:8 / span 4;margin-top:0px"><div class="frame"><div class="ph" style="aspect-ratio:9/19.5" role="img" aria-label="Placeholder: Partner Days"><span><b>IMAGE PLACEHOLDER</b>Seasonal partner day presentation (phone view)</span></div></div><figcaption>2</figcaption></figure></div><div class="row"><figure class="" style="grid-column:3 / span 8;margin-top:0px"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Placeholder: TH Global Brand Experience Guidelines"><span><b>IMAGE PLACEHOLDER</b>Tommy Hilfiger global seasonal guideline</span></div><figcaption>3</figcaption></figure></div><div class="row"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Placeholder: Tommy Hilfiger Windows"><span><b>IMAGE PLACEHOLDER</b>2D/3D seasonal window</span></div><figcaption>4</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:3/4" role="img" aria-label="Placeholder: TH &amp; CK EMEA Toolkits"><span><b>IMAGE PLACEHOLDER</b>Dual-brand EMEA retail toolkit</span></div><figcaption>5</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Fixture Activations"><span><b>IMAGE PLACEHOLDER</b>Fixture activation</span></div><figcaption>6</figcaption></figure></div><p class="captions" style="opacity: 1;">1. <b>Calvin Klein Pride, Düsseldorf</b> Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region. 2. <b>Partner Days</b> TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President. 3. <b>TH Global Brand Experience Guidelines</b> TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time. 4. <b>Tommy Hilfiger Windows</b> TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally. 5. <b>TH &amp; CK EMEA Toolkits</b> TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output. 6. <b>Fixture Activations</b> TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.</p></section>
+<p class="chunk" style="text-indent: 178.424005px; top: 162px;"><span class="pill" aria-label="2018 to 2021">2018<i aria-hidden="true"></i>2021</span> At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.<span class="end"></span></p>
+<section class="section" aria-label="Work 2"><div class="row first"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png" alt="Graphic design work for UNIQLO" loading="lazy" decoding="async" data-ph="UNIQLO In-store Messaging"><figcaption>7</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:1/1" role="img" aria-label="Placeholder: Three Store Openings"><span><b>IMAGE PLACEHOLDER</b>Store opening</span></div><figcaption>8</figcaption></figure><figure class="" style="grid-column:7 / span 5;margin-top:140px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg" alt="Local brand collaboration design" loading="lazy" decoding="async" data-ph="Local Brand Collaborations"><figcaption>9</figcaption></figure></div><div class="row"><figure class="" style="grid-column:4 / span 6;margin-top:0px"><div class="ph" style="aspect-ratio:3/2" role="img" aria-label="Placeholder: Window Concepts"><span><b>IMAGE PLACEHOLDER</b>Window concept</span></div><figcaption>10</figcaption></figure></div><p class="captions" style="opacity: 1;">7. <b>UNIQLO In-store Messaging</b> Window concepts and in-store communication for UNIQLO stores across the Benelux. 8. <b>Three Store Openings</b> TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people. 9. <b>Local Brand Collaborations</b> New local brand collaborations with Marketing across the Benelux, driving brand awareness. 10. <b>Window Concepts</b> TODO add image. Seasonal window concepts for Benelux stores.</p></section>
+<p class="chunk" style="text-indent: 783.449609px; top: 196.5px;"><span class="pill" aria-label="2016 to 2018">2016<i aria-hidden="true"></i>2018</span> Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.<span class="end"></span></p>
+<section class="section" aria-label="Work 3"><div class="row first"><figure class="" style="grid-column:3 / span 7;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png" alt="Ace &amp; Tate eyewear product design" loading="lazy" decoding="async" data-ph="Ace &amp; Tate Collections"><figcaption>11</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Technical Design"><span><b>IMAGE PLACEHOLDER</b>Technical drawing of a frame</span></div><figcaption>12</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/5" role="img" aria-label="Placeholder: Trend Research"><span><b>IMAGE PLACEHOLDER</b>Trend research board</span></div><figcaption>13</figcaption></figure></div><p class="captions" style="opacity: 1;">11. <b>Ace &amp; Tate Collections</b> Eyewear collection development from concept to production. 12. <b>Technical Design</b> TODO add image. Technical drawings and supplier coordination. 13. <b>Trend Research</b> TODO add image. Trend research feeding the main and seasonal collections.</p></section>
+<footer><p>In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.</p><p><a href="https://pieters-new-portfolio.webflow.io/">Projects</a>, <a href="https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/">LinkedIn</a>, <a href="mailto:pieterbroekhoven@gmail.com">pieterbroekhoven@gmail.com</a></p></footer>
+<div class="page" id="page"><p class="chunk" style="top: 24px; text-indent: 0px;"><a href="#">Pieter Broekhoven.</a> I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div><p class="chunk" style="text-indent: 726.941431px; top: 93px;"><span class="pill" aria-label="2021 to 2024">2021<i aria-hidden="true"></i>2024</span> At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.<span class="end"></span></p>
+          <section class="section" aria-label="Work 1"><div class="row first"><figure class="" style="grid-column:2 / span 4;margin-top:120px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg" alt="Calvin Klein Pride display in Düsseldorf" decoding="async" data-ph="Calvin Klein Pride, Düsseldorf" style="aspect-ratio:4/5;object-fit:cover"><figcaption>1</figcaption></figure><figure class="phone" style="grid-column:8 / span 4;margin-top:0px"><div class="frame"><div class="ph" style="aspect-ratio:9/19.5" role="img" aria-label="Placeholder: Partner Days"><span><b>IMAGE PLACEHOLDER</b>Seasonal partner day presentation (phone view)</span></div></div><figcaption>2</figcaption></figure></div><div class="row"><figure class="" style="grid-column:3 / span 8;margin-top:0px"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Placeholder: TH Global Brand Experience Guidelines"><span><b>IMAGE PLACEHOLDER</b>Tommy Hilfiger global seasonal guideline</span></div><figcaption>3</figcaption></figure></div><div class="row"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Placeholder: Tommy Hilfiger Windows"><span><b>IMAGE PLACEHOLDER</b>2D/3D seasonal window</span></div><figcaption>4</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:3/4" role="img" aria-label="Placeholder: TH &amp; CK EMEA Toolkits"><span><b>IMAGE PLACEHOLDER</b>Dual-brand EMEA retail toolkit</span></div><figcaption>5</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Fixture Activations"><span><b>IMAGE PLACEHOLDER</b>Fixture activation</span></div><figcaption>6</figcaption></figure></div><p class="captions" style="opacity: 1;">1. <b>Calvin Klein Pride, Düsseldorf</b> Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region. 2. <b>Partner Days</b> TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President. 3. <b>TH Global Brand Experience Guidelines</b> TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time. 4. <b>Tommy Hilfiger Windows</b> TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally. 5. <b>TH &amp; CK EMEA Toolkits</b> TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output. 6. <b>Fixture Activations</b> TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.</p></section><p class="chunk" style="text-indent: 178.424005px; top: 162px;"><span class="pill" aria-label="2018 to 2021">2018<i aria-hidden="true"></i>2021</span> At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.<span class="end"></span></p>
+          <section class="section" aria-label="Work 2"><div class="row first"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png" alt="Graphic design work for UNIQLO" loading="lazy" decoding="async" data-ph="UNIQLO In-store Messaging"><figcaption>7</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:1/1" role="img" aria-label="Placeholder: Three Store Openings"><span><b>IMAGE PLACEHOLDER</b>Store opening</span></div><figcaption>8</figcaption></figure><figure class="" style="grid-column:7 / span 5;margin-top:140px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg" alt="Local brand collaboration design" loading="lazy" decoding="async" data-ph="Local Brand Collaborations"><figcaption>9</figcaption></figure></div><div class="row"><figure class="" style="grid-column:4 / span 6;margin-top:0px"><div class="ph" style="aspect-ratio:3/2" role="img" aria-label="Placeholder: Window Concepts"><span><b>IMAGE PLACEHOLDER</b>Window concept</span></div><figcaption>10</figcaption></figure></div><p class="captions" style="opacity: 1;">7. <b>UNIQLO In-store Messaging</b> Window concepts and in-store communication for UNIQLO stores across the Benelux. 8. <b>Three Store Openings</b> TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people. 9. <b>Local Brand Collaborations</b> New local brand collaborations with Marketing across the Benelux, driving brand awareness. 10. <b>Window Concepts</b> TODO add image. Seasonal window concepts for Benelux stores.</p></section><p class="chunk" style="text-indent: 783.449609px; top: 196.5px;"><span class="pill" aria-label="2016 to 2018">2016<i aria-hidden="true"></i>2018</span> Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.<span class="end"></span></p>
+          <section class="section" aria-label="Work 3"><div class="row first"><figure class="" style="grid-column:3 / span 7;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png" alt="Ace &amp; Tate eyewear product design" loading="lazy" decoding="async" data-ph="Ace &amp; Tate Collections"><figcaption>11</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Technical Design"><span><b>IMAGE PLACEHOLDER</b>Technical drawing of a frame</span></div><figcaption>12</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/5" role="img" aria-label="Placeholder: Trend Research"><span><b>IMAGE PLACEHOLDER</b>Trend research board</span></div><figcaption>13</figcaption></figure></div><p class="captions" style="opacity: 1;">11. <b>Ace &amp; Tate Collections</b> Eyewear collection development from concept to production. 12. <b>Technical Design</b> TODO add image. Technical drawings and supplier coordination. 13. <b>Trend Research</b> TODO add image. Trend research feeding the main and seasonal collections.</p></section><footer><p>In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.</p><p><a href="https://pieters-new-portfolio.webflow.io/">Projects</a>, <a href="https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/">LinkedIn</a>, <a href="mailto:pieterbroekhoven@gmail.com">pieterbroekhoven@gmail.com</a></p></footer></div>
+<script>
+{
+/* =====================================================================
+   CONTENT — edit everything here.
+   Placeholders to replace are marked "TODO" (they show as grey tiles).
+   ===================================================================== */
+const CDN = "https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/";
+
+const SITE = {
+  name: "Pieter Broekhoven",
+  nameHref: "#",
+  // opening sentence: the only text on screen when the page loads
+  intro: `I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.`,
+  closing: "In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.",
+  links: [
+    { label: "Projects", href: "https://pieters-new-portfolio.webflow.io/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/" },
+    { label: "pieterbroekhoven@gmail.com", href: "mailto:pieterbroekhoven@gmail.com" }
+  ]
+};
+
+/* Each era = one chunk of the bio + one gallery section.
+   Item fields: src (image URL) OR ph (placeholder text), title + text (caption),
+   col (grid-column on 12 cols), dy (px pushed down), ratio (placeholder
+   aspect-ratio), phone (phone frame), small (pairs up on mobile). */
+const ERAS = [
+  {
+    // first chunk: intro (current role) + first dated sentence
+    html: `{2021|2024} At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.`,
+    rows: [
+      // first images after the first line docks: portrait photo left (lower), tall phone right
+      [ { src: CDN+"62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg", alt:"Calvin Klein Pride display in Düsseldorf", title:"Calvin Klein Pride, Düsseldorf", text:"Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region.", col:"2 / span 4", ratio:"4/5", cover:true, dy:120 },
+        { ph:"Seasonal partner day presentation (phone view)", title:"Partner Days", text:"TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President.", col:"8 / span 4", phone:true } ],
+      // then one wide image centred below
+      [ { ph:"Tommy Hilfiger global seasonal guideline", title:"TH Global Brand Experience Guidelines", text:"TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time.", col:"3 / span 8", ratio:"16/10" } ],
+      [ { ph:"2D/3D seasonal window", title:"Tommy Hilfiger Windows", text:"TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally.", col:"2 / span 10", ratio:"16/9" } ],
+      [ { ph:"Dual-brand EMEA retail toolkit", title:"TH & CK EMEA Toolkits", text:"TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output.", col:"2 / span 4", ratio:"3/4", small:true },
+        { ph:"Fixture activation", title:"Fixture Activations", text:"TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.", col:"7 / span 5", ratio:"4/3", dy:160, small:true } ]
+    ]
+  },
+  {
+    html: `{2018|2021} At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.`,
+    rows: [
+      [ { src: CDN+"6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png", alt:"Graphic design work for UNIQLO", title:"UNIQLO In-store Messaging", text:"Window concepts and in-store communication for UNIQLO stores across the Benelux.", col:"2 / span 10" } ],
+      [ { ph:"Store opening", title:"Three Store Openings", text:"TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people.", col:"2 / span 4", ratio:"1/1", small:true },
+        { src: CDN+"6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg", alt:"Local brand collaboration design", title:"Local Brand Collaborations", text:"New local brand collaborations with Marketing across the Benelux, driving brand awareness.", col:"7 / span 5", dy:140 } ],
+      [ { ph:"Window concept", title:"Window Concepts", text:"TODO add image. Seasonal window concepts for Benelux stores.", col:"4 / span 6", ratio:"3/2" } ]
+    ]
+  },
+  {
+    html: `{2016|2018} Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.`,
+    rows: [
+      [ { src: CDN+"6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png", alt:"Ace & Tate eyewear product design", title:"Ace & Tate Collections", text:"Eyewear collection development from concept to production.", col:"3 / span 7" } ],
+      [ { ph:"Technical drawing of a frame", title:"Technical Design", text:"TODO add image. Technical drawings and supplier coordination.", col:"2 / span 4", ratio:"4/3", small:true },
+        { ph:"Trend research board", title:"Trend Research", text:"TODO add image. Trend research feeding the main and seasonal collections.", col:"7 / span 5", ratio:"4/5", dy:160, small:true } ]
+    ]
+  }
+];
+
+/* ===================================================================== */
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pill = (a, b) => `<span class="pill" aria-label="${a} to ${b}">${a}<i aria-hidden="true"></i>${b}</span>`;
+const withPills = html => html.replace(/\{(\w+)\|(\w+)\}/g, (_, a, b) => pill(esc(a), esc(b)));
+
+let n = 0;
+const page = document.getElementById('page');
+page.innerHTML = ERAS.map((e, i) => {
+  const caps = [];
+  const rows = e.rows.map((row, r) => `<div class="row${r === 0 ? ' first' : ''}">${row.map(it => {
+    n++;
+    caps.push(`${n}. <b>${esc(it.title)}</b> ${esc(it.text)}`);
+    const media = it.src
+      ? `<img src="${esc(it.src)}" alt="${esc(it.alt || it.title)}" ${n > 2 ? 'loading="lazy" ' : ''}decoding="async" data-ph="${esc(it.title)}"${it.cover ? ` style="aspect-ratio:${it.ratio};object-fit:cover"` : ''}>`
+      : `<div class="ph" style="aspect-ratio:${it.ratio || '9/19.5'}" role="img" aria-label="Placeholder: ${esc(it.title)}"><span><b>IMAGE PLACEHOLDER</b>${it.ph}</span></div>`;
+    const cls = [it.phone ? 'phone' : '', it.small ? 'small' : ''].join(' ').trim();
+    return `<figure class="${cls}" style="grid-column:${it.col};margin-top:${it.dy || 0}px">${it.phone ? `<div class="frame">${media}</div>` : media}<figcaption>${n}</figcaption></figure>`;
+  }).join('')}</div>`).join('');
+  const lead = i === 0
+    ? `<p class="chunk"><a href="${esc(SITE.nameHref)}">${esc(SITE.name)}.</a> ${SITE.intro}<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div>`
+    : '';
+  return `${lead}<p class="chunk">${withPills(e.html)}<span class="end"></span></p>
+          <section class="section" aria-label="Work ${i + 1}">${rows}<p class="captions">${caps.join(' ')}</p></section>`;
+}).join('') + `<footer><p>${esc(SITE.closing)}</p><p>${SITE.links.map(l => `<a href="${esc(l.href)}">${esc(l.label)}</a>`).join(', ')}</p></footer>`;
+
+/* broken remote image -> placeholder tile */
+page.querySelectorAll('img').forEach(img => img.addEventListener('error', () => {
+  const d = document.createElement('div');
+  d.className = 'ph'; d.style.aspectRatio = '4/3';
+  d.innerHTML = `<span><b>IMAGE PLACEHOLDER</b>${img.dataset.ph}</span>`;
+  img.replaceWith(d);
+}, { once: true }));
+
+/* dock each chunk at the end of the one before it */
+const chunks = [...page.querySelectorAll('.chunk')];
+const layout = () => {
+  let top = 24;
+  chunks.forEach((c, i) => {
+    if (i === 0) {
+      c.style.top = top + 'px'; c.style.textIndent = '0'; c._top = top;
+      document.documentElement.style.setProperty('--c0h', c.offsetHeight + 'px');
+      return;
+    }
+    const prev = chunks[i - 1];
+    const cs = getComputedStyle(prev);
+    const lh = parseFloat(cs.lineHeight), fs = parseFloat(cs.fontSize);
+    const pr = prev.getBoundingClientRect(), er = prev.querySelector('.end').getBoundingClientRect();
+    let indent = er.left - pr.left + fs * 0.27;          // one word-space after the last word
+    const lines = Math.max(1, Math.round(prev.offsetHeight / lh));
+    let t = top + (lines - 1) * lh;                       // overlap the previous chunk's last line
+    if (indent > pr.width - fs * 6) { indent = 0; t += lh; }  // no room: start on a new line
+    c.style.textIndent = indent + 'px';
+    c.style.top = t + 'px'; c._top = t;
+    top = t;
+  });
+};
+
+/* ---------- progressive blur behind the docked bio ----------
+   Chosen settings: {"edge":70,"ramp":100,"blur":20.5,"layers":11,"wash":75,"overlap":3}
+   Many gentle backdrop-blur layers whose fade-ins overlap, so the blur builds evenly.
+   It begins EDGE px below the last docked line and reaches full strength RAMP px above that. */
+const BLUR = { edge: 70, ramp: 100, blur: 20.5, layers: 11, wash: 75, overlap: 3 };
+const band = document.getElementById('band');
+{
+  const CURVE = [0.5, 0.75, 1, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16].slice(0, BLUR.layers);
+  const k = BLUR.blur / Math.sqrt(CURVE.reduce((s, b) => s + b * b, 0));
+  const N = CURVE.length, R = BLUR.ramp, w = BLUR.wash / 100;
+  document.documentElement.style.setProperty('--edge', BLUR.edge + 'px');
+  band.innerHTML = CURVE.map((b, i) => {
+    const from = R * i / N, to = Math.min(R, R * (i + BLUR.overlap) / N);
+    const m = `linear-gradient(to top,transparent ${from.toFixed(1)}px,#000 ${to.toFixed(1)}px)`;
+    const f = `blur(${(b * k).toFixed(2)}px)`;
+    return `<div style="backdrop-filter:${f};-webkit-backdrop-filter:${f};mask-image:${m};-webkit-mask-image:${m}"></div>`;
+  }).join('') +
+  `<div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,${(w * .16).toFixed(3)}) ${R * .3}px,rgba(255,255,255,${(w * .56).toFixed(3)}) ${R * .65}px,rgba(255,255,255,${w}) ${R}px)"></div>`;
+}
+
+/* track the bottom of the docked bio; fade captions out before they reach it */
+const caps = [...page.querySelectorAll('.captions')];
+let ticking = false;
+const track = () => {
+  ticking = false;
+  let bb = 0;
+  chunks.forEach(c => { const r = c.getBoundingClientRect(); if (r.top <= c._top + 1.5) bb = Math.max(bb, r.bottom); });
+  document.documentElement.style.setProperty('--bb', bb + 'px');
+  caps.forEach(c => {
+    const t = c.getBoundingClientRect().top;
+    c.style.opacity = Math.min(1, Math.max(0, (t - bb - 10) / 90));
+  });
+};
+const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(track); } };
+addEventListener('scroll', onScroll, { passive: true });
+
+/* fade images in */
+const figObs = new IntersectionObserver(entries => entries.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); figObs.unobserve(en.target); }
+}), { rootMargin: '0px 0px -8% 0px' });
+page.querySelectorAll('figure').forEach(f => figObs.observe(f));
+
+let rz;
+addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(() => { layout(); track(); }); });
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { layout(); track(); });
+layout(); track();
+}
+</script>
+<body>
+
+<div class="band" id="band" aria-hidden="true"><div style="backdrop-filter:blur(0.84px);-webkit-backdrop-filter:blur(0.84px);mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px);-webkit-mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px)"></div><div style="backdrop-filter:blur(1.26px);-webkit-backdrop-filter:blur(1.26px);mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px);-webkit-mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px)"></div><div style="backdrop-filter:blur(1.68px);-webkit-backdrop-filter:blur(1.68px);mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px);-webkit-mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px)"></div><div style="backdrop-filter:blur(2.52px);-webkit-backdrop-filter:blur(2.52px);mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px);-webkit-mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px)"></div><div style="backdrop-filter:blur(3.36px);-webkit-backdrop-filter:blur(3.36px);mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px);-webkit-mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px)"></div><div style="backdrop-filter:blur(4.19px);-webkit-backdrop-filter:blur(4.19px);mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px);-webkit-mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px)"></div><div style="backdrop-filter:blur(5.03px);-webkit-backdrop-filter:blur(5.03px);mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px);-webkit-mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px)"></div><div style="backdrop-filter:blur(6.71px);-webkit-backdrop-filter:blur(6.71px);mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px);-webkit-mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px)"></div><div style="backdrop-filter:blur(8.39px);-webkit-backdrop-filter:blur(8.39px);mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px)"></div><div style="backdrop-filter:blur(10.07px);-webkit-backdrop-filter:blur(10.07px);mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px)"></div><div style="backdrop-filter:blur(11.74px);-webkit-backdrop-filter:blur(11.74px);mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px)"></div><div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,0.120) 30px,rgba(255,255,255,0.420) 65px,rgba(255,255,255,0.75) 100px)"></div></div>
+<div class="page" id="page"><p class="chunk" style="top: 24px; text-indent: 0px;"><a href="#">Pieter Broekhoven.</a> I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div><p class="chunk" style="text-indent: 726.941431px; top: 93px;"><span class="pill" aria-label="2021 to 2024">2021<i aria-hidden="true"></i>2024</span> At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.<span class="end"></span></p>
+          <section class="section" aria-label="Work 1"><div class="row first"><figure class="" style="grid-column:2 / span 4;margin-top:120px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg" alt="Calvin Klein Pride display in Düsseldorf" decoding="async" data-ph="Calvin Klein Pride, Düsseldorf" style="aspect-ratio:4/5;object-fit:cover"><figcaption>1</figcaption></figure><figure class="phone" style="grid-column:8 / span 4;margin-top:0px"><div class="frame"><div class="ph" style="aspect-ratio:9/19.5" role="img" aria-label="Placeholder: Partner Days"><span><b>IMAGE PLACEHOLDER</b>Seasonal partner day presentation (phone view)</span></div></div><figcaption>2</figcaption></figure></div><div class="row"><figure class="" style="grid-column:3 / span 8;margin-top:0px"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Placeholder: TH Global Brand Experience Guidelines"><span><b>IMAGE PLACEHOLDER</b>Tommy Hilfiger global seasonal guideline</span></div><figcaption>3</figcaption></figure></div><div class="row"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Placeholder: Tommy Hilfiger Windows"><span><b>IMAGE PLACEHOLDER</b>2D/3D seasonal window</span></div><figcaption>4</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:3/4" role="img" aria-label="Placeholder: TH &amp; CK EMEA Toolkits"><span><b>IMAGE PLACEHOLDER</b>Dual-brand EMEA retail toolkit</span></div><figcaption>5</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Fixture Activations"><span><b>IMAGE PLACEHOLDER</b>Fixture activation</span></div><figcaption>6</figcaption></figure></div><p class="captions" style="opacity: 1;">1. <b>Calvin Klein Pride, Düsseldorf</b> Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region. 2. <b>Partner Days</b> TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President. 3. <b>TH Global Brand Experience Guidelines</b> TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time. 4. <b>Tommy Hilfiger Windows</b> TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally. 5. <b>TH &amp; CK EMEA Toolkits</b> TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output. 6. <b>Fixture Activations</b> TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.</p></section><p class="chunk" style="text-indent: 178.424005px; top: 162px;"><span class="pill" aria-label="2018 to 2021">2018<i aria-hidden="true"></i>2021</span> At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.<span class="end"></span></p>
+          <section class="section" aria-label="Work 2"><div class="row first"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png" alt="Graphic design work for UNIQLO" loading="lazy" decoding="async" data-ph="UNIQLO In-store Messaging"><figcaption>7</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:1/1" role="img" aria-label="Placeholder: Three Store Openings"><span><b>IMAGE PLACEHOLDER</b>Store opening</span></div><figcaption>8</figcaption></figure><figure class="" style="grid-column:7 / span 5;margin-top:140px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg" alt="Local brand collaboration design" loading="lazy" decoding="async" data-ph="Local Brand Collaborations"><figcaption>9</figcaption></figure></div><div class="row"><figure class="" style="grid-column:4 / span 6;margin-top:0px"><div class="ph" style="aspect-ratio:3/2" role="img" aria-label="Placeholder: Window Concepts"><span><b>IMAGE PLACEHOLDER</b>Window concept</span></div><figcaption>10</figcaption></figure></div><p class="captions" style="opacity: 1;">7. <b>UNIQLO In-store Messaging</b> Window concepts and in-store communication for UNIQLO stores across the Benelux. 8. <b>Three Store Openings</b> TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people. 9. <b>Local Brand Collaborations</b> New local brand collaborations with Marketing across the Benelux, driving brand awareness. 10. <b>Window Concepts</b> TODO add image. Seasonal window concepts for Benelux stores.</p></section><p class="chunk" style="text-indent: 783.449609px; top: 196.5px;"><span class="pill" aria-label="2016 to 2018">2016<i aria-hidden="true"></i>2018</span> Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.<span class="end"></span></p>
+          <section class="section" aria-label="Work 3"><div class="row first"><figure class="" style="grid-column:3 / span 7;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png" alt="Ace &amp; Tate eyewear product design" loading="lazy" decoding="async" data-ph="Ace &amp; Tate Collections"><figcaption>11</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Technical Design"><span><b>IMAGE PLACEHOLDER</b>Technical drawing of a frame</span></div><figcaption>12</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/5" role="img" aria-label="Placeholder: Trend Research"><span><b>IMAGE PLACEHOLDER</b>Trend research board</span></div><figcaption>13</figcaption></figure></div><p class="captions" style="opacity: 1;">11. <b>Ace &amp; Tate Collections</b> Eyewear collection development from concept to production. 12. <b>Technical Design</b> TODO add image. Technical drawings and supplier coordination. 13. <b>Trend Research</b> TODO add image. Trend research feeding the main and seasonal collections.</p></section><footer><p>In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.</p><p><a href="https://pieters-new-portfolio.webflow.io/">Projects</a>, <a href="https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/">LinkedIn</a>, <a href="mailto:pieterbroekhoven@gmail.com">pieterbroekhoven@gmail.com</a></p></footer></div>
+
+<script>
+{
+/* =====================================================================
+   CONTENT — edit everything here.
+   Placeholders to replace are marked "TODO" (they show as grey tiles).
+   ===================================================================== */
+const CDN = "https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/";
+
+const SITE = {
+  name: "Pieter Broekhoven",
+  nameHref: "#",
+  // opening sentence: the only text on screen when the page loads
+  intro: `I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.`,
+  closing: "In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.",
+  links: [
+    { label: "Projects", href: "https://pieters-new-portfolio.webflow.io/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/" },
+    { label: "pieterbroekhoven@gmail.com", href: "mailto:pieterbroekhoven@gmail.com" }
+  ]
+};
+
+/* Each era = one chunk of the bio + one gallery section.
+   Item fields: src (image URL) OR ph (placeholder text), title + text (caption),
+   col (grid-column on 12 cols), dy (px pushed down), ratio (placeholder
+   aspect-ratio), phone (phone frame), small (pairs up on mobile). */
+const ERAS = [
+  {
+    // first chunk: intro (current role) + first dated sentence
+    html: `{2021|2024} At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.`,
+    rows: [
+      // first images after the first line docks: portrait photo left (lower), tall phone right
+      [ { src: CDN+"62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg", alt:"Calvin Klein Pride display in Düsseldorf", title:"Calvin Klein Pride, Düsseldorf", text:"Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region.", col:"2 / span 4", ratio:"4/5", cover:true, dy:120 },
+        { ph:"Seasonal partner day presentation (phone view)", title:"Partner Days", text:"TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President.", col:"8 / span 4", phone:true } ],
+      // then one wide image centred below
+      [ { ph:"Tommy Hilfiger global seasonal guideline", title:"TH Global Brand Experience Guidelines", text:"TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time.", col:"3 / span 8", ratio:"16/10" } ],
+      [ { ph:"2D/3D seasonal window", title:"Tommy Hilfiger Windows", text:"TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally.", col:"2 / span 10", ratio:"16/9" } ],
+      [ { ph:"Dual-brand EMEA retail toolkit", title:"TH & CK EMEA Toolkits", text:"TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output.", col:"2 / span 4", ratio:"3/4", small:true },
+        { ph:"Fixture activation", title:"Fixture Activations", text:"TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.", col:"7 / span 5", ratio:"4/3", dy:160, small:true } ]
+    ]
+  },
+  {
+    html: `{2018|2021} At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.`,
+    rows: [
+      [ { src: CDN+"6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png", alt:"Graphic design work for UNIQLO", title:"UNIQLO In-store Messaging", text:"Window concepts and in-store communication for UNIQLO stores across the Benelux.", col:"2 / span 10" } ],
+      [ { ph:"Store opening", title:"Three Store Openings", text:"TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people.", col:"2 / span 4", ratio:"1/1", small:true },
+        { src: CDN+"6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg", alt:"Local brand collaboration design", title:"Local Brand Collaborations", text:"New local brand collaborations with Marketing across the Benelux, driving brand awareness.", col:"7 / span 5", dy:140 } ],
+      [ { ph:"Window concept", title:"Window Concepts", text:"TODO add image. Seasonal window concepts for Benelux stores.", col:"4 / span 6", ratio:"3/2" } ]
+    ]
+  },
+  {
+    html: `{2016|2018} Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.`,
+    rows: [
+      [ { src: CDN+"6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png", alt:"Ace & Tate eyewear product design", title:"Ace & Tate Collections", text:"Eyewear collection development from concept to production.", col:"3 / span 7" } ],
+      [ { ph:"Technical drawing of a frame", title:"Technical Design", text:"TODO add image. Technical drawings and supplier coordination.", col:"2 / span 4", ratio:"4/3", small:true },
+        { ph:"Trend research board", title:"Trend Research", text:"TODO add image. Trend research feeding the main and seasonal collections.", col:"7 / span 5", ratio:"4/5", dy:160, small:true } ]
+    ]
+  }
+];
+
+/* ===================================================================== */
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pill = (a, b) => `<span class="pill" aria-label="${a} to ${b}">${a}<i aria-hidden="true"></i>${b}</span>`;
+const withPills = html => html.replace(/\{(\w+)\|(\w+)\}/g, (_, a, b) => pill(esc(a), esc(b)));
+
+let n = 0;
+const page = document.getElementById('page');
+page.innerHTML = ERAS.map((e, i) => {
+  const caps = [];
+  const rows = e.rows.map((row, r) => `<div class="row${r === 0 ? ' first' : ''}">${row.map(it => {
+    n++;
+    caps.push(`${n}. <b>${esc(it.title)}</b> ${esc(it.text)}`);
+    const media = it.src
+      ? `<img src="${esc(it.src)}" alt="${esc(it.alt || it.title)}" ${n > 2 ? 'loading="lazy" ' : ''}decoding="async" data-ph="${esc(it.title)}"${it.cover ? ` style="aspect-ratio:${it.ratio};object-fit:cover"` : ''}>`
+      : `<div class="ph" style="aspect-ratio:${it.ratio || '9/19.5'}" role="img" aria-label="Placeholder: ${esc(it.title)}"><span><b>IMAGE PLACEHOLDER</b>${it.ph}</span></div>`;
+    const cls = [it.phone ? 'phone' : '', it.small ? 'small' : ''].join(' ').trim();
+    return `<figure class="${cls}" style="grid-column:${it.col};margin-top:${it.dy || 0}px">${it.phone ? `<div class="frame">${media}</div>` : media}<figcaption>${n}</figcaption></figure>`;
+  }).join('')}</div>`).join('');
+  const lead = i === 0
+    ? `<p class="chunk"><a href="${esc(SITE.nameHref)}">${esc(SITE.name)}.</a> ${SITE.intro}<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div>`
+    : '';
+  return `${lead}<p class="chunk">${withPills(e.html)}<span class="end"></span></p>
+          <section class="section" aria-label="Work ${i + 1}">${rows}<p class="captions">${caps.join(' ')}</p></section>`;
+}).join('') + `<footer><p>${esc(SITE.closing)}</p><p>${SITE.links.map(l => `<a href="${esc(l.href)}">${esc(l.label)}</a>`).join(', ')}</p></footer>`;
+
+/* broken remote image -> placeholder tile */
+page.querySelectorAll('img').forEach(img => img.addEventListener('error', () => {
+  const d = document.createElement('div');
+  d.className = 'ph'; d.style.aspectRatio = '4/3';
+  d.innerHTML = `<span><b>IMAGE PLACEHOLDER</b>${img.dataset.ph}</span>`;
+  img.replaceWith(d);
+}, { once: true }));
+
+/* dock each chunk at the end of the one before it */
+const chunks = [...page.querySelectorAll('.chunk')];
+const layout = () => {
+  let top = 24;
+  chunks.forEach((c, i) => {
+    if (i === 0) {
+      c.style.top = top + 'px'; c.style.textIndent = '0'; c._top = top;
+      document.documentElement.style.setProperty('--c0h', c.offsetHeight + 'px');
+      return;
+    }
+    const prev = chunks[i - 1];
+    const cs = getComputedStyle(prev);
+    const lh = parseFloat(cs.lineHeight), fs = parseFloat(cs.fontSize);
+    const pr = prev.getBoundingClientRect(), er = prev.querySelector('.end').getBoundingClientRect();
+    let indent = er.left - pr.left + fs * 0.27;          // one word-space after the last word
+    const lines = Math.max(1, Math.round(prev.offsetHeight / lh));
+    let t = top + (lines - 1) * lh;                       // overlap the previous chunk's last line
+    if (indent > pr.width - fs * 6) { indent = 0; t += lh; }  // no room: start on a new line
+    c.style.textIndent = indent + 'px';
+    c.style.top = t + 'px'; c._top = t;
+    top = t;
+  });
+};
+
+/* ---------- progressive blur behind the docked bio ----------
+   Chosen settings: {"edge":70,"ramp":100,"blur":20.5,"layers":11,"wash":75,"overlap":3}
+   Many gentle backdrop-blur layers whose fade-ins overlap, so the blur builds evenly.
+   It begins EDGE px below the last docked line and reaches full strength RAMP px above that. */
+const BLUR = { edge: 70, ramp: 100, blur: 20.5, layers: 11, wash: 75, overlap: 3 };
+const band = document.getElementById('band');
+{
+  const CURVE = [0.5, 0.75, 1, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16].slice(0, BLUR.layers);
+  const k = BLUR.blur / Math.sqrt(CURVE.reduce((s, b) => s + b * b, 0));
+  const N = CURVE.length, R = BLUR.ramp, w = BLUR.wash / 100;
+  document.documentElement.style.setProperty('--edge', BLUR.edge + 'px');
+  band.innerHTML = CURVE.map((b, i) => {
+    const from = R * i / N, to = Math.min(R, R * (i + BLUR.overlap) / N);
+    const m = `linear-gradient(to top,transparent ${from.toFixed(1)}px,#000 ${to.toFixed(1)}px)`;
+    const f = `blur(${(b * k).toFixed(2)}px)`;
+    return `<div style="backdrop-filter:${f};-webkit-backdrop-filter:${f};mask-image:${m};-webkit-mask-image:${m}"></div>`;
+  }).join('') +
+  `<div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,${(w * .16).toFixed(3)}) ${R * .3}px,rgba(255,255,255,${(w * .56).toFixed(3)}) ${R * .65}px,rgba(255,255,255,${w}) ${R}px)"></div>`;
+}
+
+/* track the bottom of the docked bio; fade captions out before they reach it */
+const caps = [...page.querySelectorAll('.captions')];
+let ticking = false;
+const track = () => {
+  ticking = false;
+  let bb = 0;
+  chunks.forEach(c => { const r = c.getBoundingClientRect(); if (r.top <= c._top + 1.5) bb = Math.max(bb, r.bottom); });
+  document.documentElement.style.setProperty('--bb', bb + 'px');
+  caps.forEach(c => {
+    const t = c.getBoundingClientRect().top;
+    c.style.opacity = Math.min(1, Math.max(0, (t - bb - 10) / 90));
+  });
+};
+const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(track); } };
+addEventListener('scroll', onScroll, { passive: true });
+
+/* fade images in */
+const figObs = new IntersectionObserver(entries => entries.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); figObs.unobserve(en.target); }
+}), { rootMargin: '0px 0px -8% 0px' });
+page.querySelectorAll('figure').forEach(f => figObs.observe(f));
+
+let rz;
+addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(() => { layout(); track(); }); });
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { layout(); track(); });
+layout(); track();
+}
+</script>
+
+
+</body>
+<html lang="en" style="--edge: 70px; --c0h: 102px; --bb: 126px;"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pieter Broekhoven</title>
+<meta name="description" content="Pieter Broekhoven — brand design leader in Amsterdam. Design direction and global consumer brand experience for Tommy Hilfiger, Calvin Klein and UNIQLO.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pad: 10vw;
+    --bio: clamp(20px, 2.07vw, 30px);
+    --c0h: 200px;            /* height of the first bio chunk, set by JS */
+    --ink:#000; --bg:#fff; --ph:#efefec; --muted:#8a8a86;
+  }
+  *{box-sizing:border-box;min-width:0}
+  html,body{margin:0;background:var(--bg);color:var(--ink)}
+  body{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+  a:hover,a:focus-visible{text-decoration-thickness:2px;outline:none}
+
+  .page{padding:0 var(--pad)}
+
+  /* ---------- bio chunks ----------
+     Each era's text is its own sticky block in the page flow. It scrolls up
+     with the gallery and docks exactly at the end of the text above it
+     (JS sets its `top` and first-line `text-indent`), so the paragraph
+     appears to grow as you scroll. */
+  .chunk{position:sticky;z-index:10;margin:0;max-width:1120px;pointer-events:none;
+         font-size:var(--bio);font-weight:500;line-height:1.15;letter-spacing:-.02em}
+  .chunk a{pointer-events:auto}
+  .chunk:first-child{padding-top:0;margin-top:24px}
+  .end{display:inline}
+
+  .pill{display:inline-flex;align-items:center;gap:.45em;vertical-align:.18em;
+        background:#000;color:#fff;border-radius:999px;padding:.26em .75em;
+        font-size:.44em;line-height:1;font-weight:500;letter-spacing:0;white-space:nowrap;text-indent:0}
+  .pill i{display:inline-block;width:2.2em;height:1px;background:#fff}
+
+  /* ---------- gallery ---------- */
+  .section{padding-bottom:35vh}
+  .row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start;margin-top:clamp(110px,14vw,220px)}
+  .row.first{margin-top:clamp(70px,8vw,120px)}
+  /* opening: only the intro on a white page; the first dated line waits ~70% down */
+  .lead-gap{height:max(80px, calc(70vh - var(--c0h) - 24px))}
+  .section:first-of-type .row.first{margin-top:max(160px, 26vh)}
+  figure{margin:0;opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+  figure.in{opacity:1;transform:none}
+  figure img,.ph{display:block;width:100%;height:auto}
+  figcaption{font-size:11px;font-weight:400;margin-top:8px;line-height:1}
+  .ph{background:var(--ph);display:flex;align-items:center;justify-content:center;text-align:center;
+      padding:1.5em;font-size:12px;line-height:1.35;color:var(--muted)}
+  .ph b{display:block;color:#555;font-weight:600;margin-bottom:.3em;font-size:10px;letter-spacing:.02em}
+
+  .phone .frame{border:9px solid #111;border-radius:38px;overflow:hidden;background:#fff;box-shadow:0 0 0 2px #c9a3ae}
+  .phone .frame img,.phone .frame .ph{aspect-ratio:9/19.5;object-fit:cover}
+
+  .captions{margin:clamp(90px,10vw,160px) 0 0;font-size:11.5px;line-height:1.4;text-align:justify;hyphens:auto}
+  .captions b{font-weight:600;text-transform:uppercase}
+
+  /* ---------- progressive blur behind the docked bio ---------- */
+  .band{position:fixed;left:0;right:0;top:0;height:calc(var(--bb, 0px) + var(--edge, 70px));z-index:5;pointer-events:none}
+  .band div{position:absolute;inset:0}
+
+  /* ---------- footer ---------- */
+  footer{padding:20vh 0 40px;font-size:var(--bio);font-weight:500;line-height:1.15;letter-spacing:-.02em;max-width:1120px}
+  footer p{margin:0 0 .45em}
+
+  @media (max-width:800px){
+    :root{--bio:17px;--pad:20px}
+    .row{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;margin-top:80px}
+    .row figure{grid-column:1 / -1 !important;margin-top:0 !important}
+    .row figure.small{grid-column:auto !important}
+    .row figure.phone{grid-column:1 / span 1 !important}
+    .section{padding-bottom:25vh}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important}
+    figure{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="band" id="band" aria-hidden="true"><div style="backdrop-filter:blur(0.84px);-webkit-backdrop-filter:blur(0.84px);mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px);-webkit-mask-image:linear-gradient(to top,transparent 0.0px,#000 27.3px)"></div><div style="backdrop-filter:blur(1.26px);-webkit-backdrop-filter:blur(1.26px);mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px);-webkit-mask-image:linear-gradient(to top,transparent 9.1px,#000 36.4px)"></div><div style="backdrop-filter:blur(1.68px);-webkit-backdrop-filter:blur(1.68px);mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px);-webkit-mask-image:linear-gradient(to top,transparent 18.2px,#000 45.5px)"></div><div style="backdrop-filter:blur(2.52px);-webkit-backdrop-filter:blur(2.52px);mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px);-webkit-mask-image:linear-gradient(to top,transparent 27.3px,#000 54.5px)"></div><div style="backdrop-filter:blur(3.36px);-webkit-backdrop-filter:blur(3.36px);mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px);-webkit-mask-image:linear-gradient(to top,transparent 36.4px,#000 63.6px)"></div><div style="backdrop-filter:blur(4.19px);-webkit-backdrop-filter:blur(4.19px);mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px);-webkit-mask-image:linear-gradient(to top,transparent 45.5px,#000 72.7px)"></div><div style="backdrop-filter:blur(5.03px);-webkit-backdrop-filter:blur(5.03px);mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px);-webkit-mask-image:linear-gradient(to top,transparent 54.5px,#000 81.8px)"></div><div style="backdrop-filter:blur(6.71px);-webkit-backdrop-filter:blur(6.71px);mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px);-webkit-mask-image:linear-gradient(to top,transparent 63.6px,#000 90.9px)"></div><div style="backdrop-filter:blur(8.39px);-webkit-backdrop-filter:blur(8.39px);mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 72.7px,#000 100.0px)"></div><div style="backdrop-filter:blur(10.07px);-webkit-backdrop-filter:blur(10.07px);mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 81.8px,#000 100.0px)"></div><div style="backdrop-filter:blur(11.74px);-webkit-backdrop-filter:blur(11.74px);mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px);-webkit-mask-image:linear-gradient(to top,transparent 90.9px,#000 100.0px)"></div><div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,0.120) 30px,rgba(255,255,255,0.420) 65px,rgba(255,255,255,0.75) 100px)"></div></div>
+<div class="page" id="page"><p class="chunk" style="top: 24px; text-indent: 0px;"><a href="#">Pieter Broekhoven.</a> I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div><p class="chunk" style="text-indent: 726.941431px; top: 93px;"><span class="pill" aria-label="2021 to 2024">2021<i aria-hidden="true"></i>2024</span> At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.<span class="end"></span></p>
+          <section class="section" aria-label="Work 1"><div class="row first"><figure class="" style="grid-column:2 / span 4;margin-top:120px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg" alt="Calvin Klein Pride display in Düsseldorf" decoding="async" data-ph="Calvin Klein Pride, Düsseldorf" style="aspect-ratio:4/5;object-fit:cover"><figcaption>1</figcaption></figure><figure class="phone" style="grid-column:8 / span 4;margin-top:0px"><div class="frame"><div class="ph" style="aspect-ratio:9/19.5" role="img" aria-label="Placeholder: Partner Days"><span><b>IMAGE PLACEHOLDER</b>Seasonal partner day presentation (phone view)</span></div></div><figcaption>2</figcaption></figure></div><div class="row"><figure class="" style="grid-column:3 / span 8;margin-top:0px"><div class="ph" style="aspect-ratio:16/10" role="img" aria-label="Placeholder: TH Global Brand Experience Guidelines"><span><b>IMAGE PLACEHOLDER</b>Tommy Hilfiger global seasonal guideline</span></div><figcaption>3</figcaption></figure></div><div class="row"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><div class="ph" style="aspect-ratio:16/9" role="img" aria-label="Placeholder: Tommy Hilfiger Windows"><span><b>IMAGE PLACEHOLDER</b>2D/3D seasonal window</span></div><figcaption>4</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:3/4" role="img" aria-label="Placeholder: TH &amp; CK EMEA Toolkits"><span><b>IMAGE PLACEHOLDER</b>Dual-brand EMEA retail toolkit</span></div><figcaption>5</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Fixture Activations"><span><b>IMAGE PLACEHOLDER</b>Fixture activation</span></div><figcaption>6</figcaption></figure></div><p class="captions" style="opacity: 1;">1. <b>Calvin Klein Pride, Düsseldorf</b> Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region. 2. <b>Partner Days</b> TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President. 3. <b>TH Global Brand Experience Guidelines</b> TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time. 4. <b>Tommy Hilfiger Windows</b> TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally. 5. <b>TH &amp; CK EMEA Toolkits</b> TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output. 6. <b>Fixture Activations</b> TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.</p></section><p class="chunk" style="text-indent: 178.424005px; top: 162px;"><span class="pill" aria-label="2018 to 2021">2018<i aria-hidden="true"></i>2021</span> At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.<span class="end"></span></p>
+          <section class="section" aria-label="Work 2"><div class="row first"><figure class="" style="grid-column:2 / span 10;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png" alt="Graphic design work for UNIQLO" loading="lazy" decoding="async" data-ph="UNIQLO In-store Messaging"><figcaption>7</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:1/1" role="img" aria-label="Placeholder: Three Store Openings"><span><b>IMAGE PLACEHOLDER</b>Store opening</span></div><figcaption>8</figcaption></figure><figure class="" style="grid-column:7 / span 5;margin-top:140px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg" alt="Local brand collaboration design" loading="lazy" decoding="async" data-ph="Local Brand Collaborations"><figcaption>9</figcaption></figure></div><div class="row"><figure class="" style="grid-column:4 / span 6;margin-top:0px"><div class="ph" style="aspect-ratio:3/2" role="img" aria-label="Placeholder: Window Concepts"><span><b>IMAGE PLACEHOLDER</b>Window concept</span></div><figcaption>10</figcaption></figure></div><p class="captions" style="opacity: 1;">7. <b>UNIQLO In-store Messaging</b> Window concepts and in-store communication for UNIQLO stores across the Benelux. 8. <b>Three Store Openings</b> TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people. 9. <b>Local Brand Collaborations</b> New local brand collaborations with Marketing across the Benelux, driving brand awareness. 10. <b>Window Concepts</b> TODO add image. Seasonal window concepts for Benelux stores.</p></section><p class="chunk" style="text-indent: 783.449609px; top: 196.5px;"><span class="pill" aria-label="2016 to 2018">2016<i aria-hidden="true"></i>2018</span> Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.<span class="end"></span></p>
+          <section class="section" aria-label="Work 3"><div class="row first"><figure class="" style="grid-column:3 / span 7;margin-top:0px"><img src="https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png" alt="Ace &amp; Tate eyewear product design" loading="lazy" decoding="async" data-ph="Ace &amp; Tate Collections"><figcaption>11</figcaption></figure></div><div class="row"><figure class="small" style="grid-column:2 / span 4;margin-top:0px"><div class="ph" style="aspect-ratio:4/3" role="img" aria-label="Placeholder: Technical Design"><span><b>IMAGE PLACEHOLDER</b>Technical drawing of a frame</span></div><figcaption>12</figcaption></figure><figure class="small" style="grid-column:7 / span 5;margin-top:160px"><div class="ph" style="aspect-ratio:4/5" role="img" aria-label="Placeholder: Trend Research"><span><b>IMAGE PLACEHOLDER</b>Trend research board</span></div><figcaption>13</figcaption></figure></div><p class="captions" style="opacity: 1;">11. <b>Ace &amp; Tate Collections</b> Eyewear collection development from concept to production. 12. <b>Technical Design</b> TODO add image. Technical drawings and supplier coordination. 13. <b>Trend Research</b> TODO add image. Trend research feeding the main and seasonal collections.</p></section><footer><p>In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.</p><p><a href="https://pieters-new-portfolio.webflow.io/">Projects</a>, <a href="https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/">LinkedIn</a>, <a href="mailto:pieterbroekhoven@gmail.com">pieterbroekhoven@gmail.com</a></p></footer></div>
+
+<script>
+{
+/* =====================================================================
+   CONTENT — edit everything here.
+   Placeholders to replace are marked "TODO" (they show as grey tiles).
+   ===================================================================== */
+const CDN = "https://cdn.prod.website-files.com/6060dabb5c46964c217a5da1/";
+
+const SITE = {
+  name: "Pieter Broekhoven",
+  nameHref: "#",
+  // opening sentence: the only text on screen when the page loads
+  intro: `I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.`,
+  closing: "In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.",
+  links: [
+    { label: "Projects", href: "https://pieters-new-portfolio.webflow.io/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/" },
+    { label: "pieterbroekhoven@gmail.com", href: "mailto:pieterbroekhoven@gmail.com" }
+  ]
+};
+
+/* Each era = one chunk of the bio + one gallery section.
+   Item fields: src (image URL) OR ph (placeholder text), title + text (caption),
+   col (grid-column on 12 cols), dy (px pushed down), ratio (placeholder
+   aspect-ratio), phone (phone frame), small (pairs up on mobile). */
+const ERAS = [
+  {
+    // first chunk: intro (current role) + first dated sentence
+    html: `{2021|2024} At PVH I designed global VM guidelines, windows and dual-brand toolkits for Tommy Hilfiger and Calvin Klein.`,
+    rows: [
+      // first images after the first line docks: portrait photo left (lower), tall phone right
+      [ { src: CDN+"62c8153bdb552f66b4fd6eb1_220623_CK%20Dusseldorf_Pride_01_web.jpg", alt:"Calvin Klein Pride display in Düsseldorf", title:"Calvin Klein Pride, Düsseldorf", text:"Seasonal in-store artwork for Calvin Klein EMEA, part of the guidelines that kept brand DNA consistent across the region.", col:"2 / span 4", ratio:"4/5", cover:true, dy:120 },
+        { ph:"Seasonal partner day presentation (phone view)", title:"Partner Days", text:"TODO add image. Executive presentations and seasonal brand narrative, made with the CMO and Brand President.", col:"8 / span 4", phone:true } ],
+      // then one wide image centred below
+      [ { ph:"Tommy Hilfiger global seasonal guideline", title:"TH Global Brand Experience Guidelines", text:"TODO add image. Seasonal guidelines and toolkits for VM, windows, showrooms and store experience, rolled out to the Americas, APAC and EMEA in half the previous time.", col:"3 / span 8", ratio:"16/10" } ],
+      [ { ph:"2D/3D seasonal window", title:"Tommy Hilfiger Windows", text:"TODO add image. Graphic systems for seasonal 2D and 3D windows, aligned with in-store visuals globally.", col:"2 / span 10", ratio:"16/9" } ],
+      [ { ph:"Dual-brand EMEA retail toolkit", title:"TH & CK EMEA Toolkits", text:"TODO add image. One dual-brand workflow for print assets and retail toolkits, doubling design output.", col:"2 / span 4", ratio:"3/4", small:true },
+        { ph:"Fixture activation", title:"Fixture Activations", text:"TODO add image. Graphic systems for seasonal fixture activations across Retail, Wholesale and Outlet.", col:"7 / span 5", ratio:"4/3", dy:160, small:true } ]
+    ]
+  },
+  {
+    html: `{2018|2021} At UNIQLO Europe I designed windows and in-store messaging for the Benelux and led three store openings.`,
+    rows: [
+      [ { src: CDN+"6060de1c8c5edc3fd494ac9d_5b7abda4e9f2d54900559caa_Schermafbeelding%202018-08-20%20om%2014.57.35.png", alt:"Graphic design work for UNIQLO", title:"UNIQLO In-store Messaging", text:"Window concepts and in-store communication for UNIQLO stores across the Benelux.", col:"2 / span 10" } ],
+      [ { ph:"Store opening", title:"Three Store Openings", text:"TODO add image. Design direction and production budgets for three openings, with project teams of up to 20 people.", col:"2 / span 4", ratio:"1/1", small:true },
+        { src: CDN+"6060e5ed5c05fb6b0c2e1f7e_5fa95ce31454d92764a77e22_Untitled-1-01.jpeg", alt:"Local brand collaboration design", title:"Local Brand Collaborations", text:"New local brand collaborations with Marketing across the Benelux, driving brand awareness.", col:"7 / span 5", dy:140 } ],
+      [ { ph:"Window concept", title:"Window Concepts", text:"TODO add image. Seasonal window concepts for Benelux stores.", col:"4 / span 6", ratio:"3/2" } ]
+    ]
+  },
+  {
+    html: `{2016|2018} Before that I worked on eyewear collections at Ace &amp; Tate, from trend research to production.`,
+    rows: [
+      [ { src: CDN+"6060e5023975b0ce07ba2014_5b62e5572d3d7171cd449421_Schermafbeelding%202018-08-02%20om%2013.02.41.png", alt:"Ace & Tate eyewear product design", title:"Ace & Tate Collections", text:"Eyewear collection development from concept to production.", col:"3 / span 7" } ],
+      [ { ph:"Technical drawing of a frame", title:"Technical Design", text:"TODO add image. Technical drawings and supplier coordination.", col:"2 / span 4", ratio:"4/3", small:true },
+        { ph:"Trend research board", title:"Trend Research", text:"TODO add image. Trend research feeding the main and seasonal collections.", col:"7 / span 5", ratio:"4/5", dy:160, small:true } ]
+    ]
+  }
+];
+
+/* ===================================================================== */
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pill = (a, b) => `<span class="pill" aria-label="${a} to ${b}">${a}<i aria-hidden="true"></i>${b}</span>`;
+const withPills = html => html.replace(/\{(\w+)\|(\w+)\}/g, (_, a, b) => pill(esc(a), esc(b)));
+
+let n = 0;
+const page = document.getElementById('page');
+page.innerHTML = ERAS.map((e, i) => {
+  const caps = [];
+  const rows = e.rows.map((row, r) => `<div class="row${r === 0 ? ' first' : ''}">${row.map(it => {
+    n++;
+    caps.push(`${n}. <b>${esc(it.title)}</b> ${esc(it.text)}`);
+    const media = it.src
+      ? `<img src="${esc(it.src)}" alt="${esc(it.alt || it.title)}" ${n > 2 ? 'loading="lazy" ' : ''}decoding="async" data-ph="${esc(it.title)}"${it.cover ? ` style="aspect-ratio:${it.ratio};object-fit:cover"` : ''}>`
+      : `<div class="ph" style="aspect-ratio:${it.ratio || '9/19.5'}" role="img" aria-label="Placeholder: ${esc(it.title)}"><span><b>IMAGE PLACEHOLDER</b>${it.ph}</span></div>`;
+    const cls = [it.phone ? 'phone' : '', it.small ? 'small' : ''].join(' ').trim();
+    return `<figure class="${cls}" style="grid-column:${it.col};margin-top:${it.dy || 0}px">${it.phone ? `<div class="frame">${media}</div>` : media}<figcaption>${n}</figcaption></figure>`;
+  }).join('')}</div>`).join('');
+  const lead = i === 0
+    ? `<p class="chunk"><a href="${esc(SITE.nameHref)}">${esc(SITE.name)}.</a> ${SITE.intro}<span class="end"></span></p><div class="lead-gap" aria-hidden="true"></div>`
+    : '';
+  return `${lead}<p class="chunk">${withPills(e.html)}<span class="end"></span></p>
+          <section class="section" aria-label="Work ${i + 1}">${rows}<p class="captions">${caps.join(' ')}</p></section>`;
+}).join('') + `<footer><p>${esc(SITE.closing)}</p><p>${SITE.links.map(l => `<a href="${esc(l.href)}">${esc(l.label)}</a>`).join(', ')}</p></footer>`;
+
+/* broken remote image -> placeholder tile */
+page.querySelectorAll('img').forEach(img => img.addEventListener('error', () => {
+  const d = document.createElement('div');
+  d.className = 'ph'; d.style.aspectRatio = '4/3';
+  d.innerHTML = `<span><b>IMAGE PLACEHOLDER</b>${img.dataset.ph}</span>`;
+  img.replaceWith(d);
+}, { once: true }));
+
+/* dock each chunk at the end of the one before it */
+const chunks = [...page.querySelectorAll('.chunk')];
+const layout = () => {
+  let top = 24;
+  chunks.forEach((c, i) => {
+    if (i === 0) {
+      c.style.top = top + 'px'; c.style.textIndent = '0'; c._top = top;
+      document.documentElement.style.setProperty('--c0h', c.offsetHeight + 'px');
+      return;
+    }
+    const prev = chunks[i - 1];
+    const cs = getComputedStyle(prev);
+    const lh = parseFloat(cs.lineHeight), fs = parseFloat(cs.fontSize);
+    const pr = prev.getBoundingClientRect(), er = prev.querySelector('.end').getBoundingClientRect();
+    let indent = er.left - pr.left + fs * 0.27;          // one word-space after the last word
+    const lines = Math.max(1, Math.round(prev.offsetHeight / lh));
+    let t = top + (lines - 1) * lh;                       // overlap the previous chunk's last line
+    if (indent > pr.width - fs * 6) { indent = 0; t += lh; }  // no room: start on a new line
+    c.style.textIndent = indent + 'px';
+    c.style.top = t + 'px'; c._top = t;
+    top = t;
+  });
+};
+
+/* ---------- progressive blur behind the docked bio ----------
+   Chosen settings: {"edge":70,"ramp":100,"blur":20.5,"layers":11,"wash":75,"overlap":3}
+   Many gentle backdrop-blur layers whose fade-ins overlap, so the blur builds evenly.
+   It begins EDGE px below the last docked line and reaches full strength RAMP px above that. */
+const BLUR = { edge: 70, ramp: 100, blur: 20.5, layers: 11, wash: 75, overlap: 3 };
+const band = document.getElementById('band');
+{
+  const CURVE = [0.5, 0.75, 1, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16].slice(0, BLUR.layers);
+  const k = BLUR.blur / Math.sqrt(CURVE.reduce((s, b) => s + b * b, 0));
+  const N = CURVE.length, R = BLUR.ramp, w = BLUR.wash / 100;
+  document.documentElement.style.setProperty('--edge', BLUR.edge + 'px');
+  band.innerHTML = CURVE.map((b, i) => {
+    const from = R * i / N, to = Math.min(R, R * (i + BLUR.overlap) / N);
+    const m = `linear-gradient(to top,transparent ${from.toFixed(1)}px,#000 ${to.toFixed(1)}px)`;
+    const f = `blur(${(b * k).toFixed(2)}px)`;
+    return `<div style="backdrop-filter:${f};-webkit-backdrop-filter:${f};mask-image:${m};-webkit-mask-image:${m}"></div>`;
+  }).join('') +
+  `<div style="background:linear-gradient(to top,rgba(255,255,255,0) 0,rgba(255,255,255,${(w * .16).toFixed(3)}) ${R * .3}px,rgba(255,255,255,${(w * .56).toFixed(3)}) ${R * .65}px,rgba(255,255,255,${w}) ${R}px)"></div>`;
+}
+
+/* track the bottom of the docked bio; fade captions out before they reach it */
+const caps = [...page.querySelectorAll('.captions')];
+let ticking = false;
+const track = () => {
+  ticking = false;
+  let bb = 0;
+  chunks.forEach(c => { const r = c.getBoundingClientRect(); if (r.top <= c._top + 1.5) bb = Math.max(bb, r.bottom); });
+  document.documentElement.style.setProperty('--bb', bb + 'px');
+  caps.forEach(c => {
+    const t = c.getBoundingClientRect().top;
+    c.style.opacity = Math.min(1, Math.max(0, (t - bb - 10) / 90));
+  });
+};
+const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(track); } };
+addEventListener('scroll', onScroll, { passive: true });
+
+/* fade images in */
+const figObs = new IntersectionObserver(entries => entries.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); figObs.unobserve(en.target); }
+}), { rootMargin: '0px 0px -8% 0px' });
+page.querySelectorAll('figure').forEach(f => figObs.observe(f));
+
+let rz;
+addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(() => { layout(); track(); }); });
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { layout(); track(); });
+layout(); track();
+}
+</script>
+
+
+</body></html>
