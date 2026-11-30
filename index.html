@@ -88,6 +88,76 @@
     *{transition:none !important}
     figure{opacity:1;transform:none}
   }
+
+  /* ---------- details: wipe reveal, active year, floating title, clock, index, scroll cue, copy email ---------- */
+  .fx{position:relative;overflow:hidden}
+  .phone .fx{overflow:visible}
+  figure{opacity:1;transform:none}
+  figure .fx{clip-path:inset(100% 0 0 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+  figure.in .fx{clip-path:inset(0 0 0 0)}
+  figure .fx img{scale:1.18;transition:scale 1.4s cubic-bezier(.2,.7,.2,1)}
+  figure.in .fx img{scale:1}
+  figure figcaption{opacity:0;transition:opacity .6s ease .4s}
+  figure.in figcaption{opacity:1}
+
+  .pill{transition:background-color .5s ease}
+  .pill.on{background:var(--ac)}
+
+  .clabel{position:fixed;left:0;top:0;z-index:99;pointer-events:none;font-size:12px;font-weight:500;color:var(--ac);white-space:nowrap;opacity:0;transition:opacity .2s}
+  .clabel b{font-weight:500;color:#000;margin-right:8px;font-variant-numeric:tabular-nums}
+  .clabel.show{opacity:1}
+  @media (hover:none),(pointer:coarse){ .clabel{display:none} }
+
+  .corner{position:fixed;left:var(--pad);bottom:20px;z-index:31;display:flex;gap:18px;align-items:baseline;font-size:13px;font-weight:500;letter-spacing:-.01em}
+  .corner .clock{font-variant-numeric:tabular-nums}
+  .corner .clock i{font-style:normal;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .ibtn{font:inherit;color:#000;background:none;border:0;padding:0;cursor:pointer;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat}
+  .ibtn:hover,.ibtn:focus-visible{color:var(--ac);outline:none}
+
+  /* scroll cue: appears after a short pause, gone after the first scroll */
+  .cue{position:fixed;right:var(--pad);bottom:20px;z-index:31;display:flex;align-items:flex-end;gap:10px;font-size:13px;font-weight:500;letter-spacing:-.01em;
+    opacity:0;transform:translateY(6px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+  .cue.show{opacity:1;transform:none}
+  .cue i{position:relative;display:block;width:1px;height:30px;background:#d4d4d4;overflow:hidden;margin-bottom:2px}
+  .cue i::after{content:"";position:absolute;left:0;top:0;width:1px;height:12px;background:var(--ac);animation:cue 1.8s cubic-bezier(.7,0,.2,1) infinite}
+  @keyframes cue{0%{transform:translateY(-12px)}70%,100%{transform:translateY(30px)}}
+
+  /* index overlay */
+  .idx{position:fixed;inset:0;z-index:80;background:#fff;overflow:auto;padding:24px var(--pad) 60px;display:none}
+  .idx.open{display:block;animation:idxin .45s cubic-bezier(.2,.7,.2,1)}
+  @keyframes idxin{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0)}}
+  .idx header{display:flex;justify-content:space-between;align-items:baseline;font-size:var(--bio);font-weight:500;letter-spacing:-.02em;margin-bottom:40px}
+  .idx header button{font:500 13px Inter,sans-serif;color:#000;background:none;border:0;cursor:pointer;padding:6px 0;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat}
+  .idx header button:hover,.idx header button:focus-visible{color:var(--ac);outline:none}
+  .idx .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:40px 24px}
+  .idx .it{all:unset;cursor:pointer;display:block;font-size:11px;line-height:1.35}
+  .idx .it .th{aspect-ratio:4/5;overflow:hidden;background:#f2f2f0;margin-bottom:8px;display:flex;align-items:center;justify-content:center;color:#999;text-align:center;padding:0}
+  .idx .it img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+  .idx .it:hover img,.idx .it:focus-visible img{transform:scale(1.05)}
+  .idx .it:hover b,.idx .it:focus-visible b{color:var(--ac)}
+  .idx .it:focus-visible .th{outline:2px solid var(--ac);outline-offset:3px}
+  .idx .it b{font-weight:600;text-transform:uppercase;display:block;margin-top:2px}
+
+  /* email: small pill above the link says what a click does */
+  a[data-tip]{position:relative}
+  a[data-tip]::after{content:attr(data-tip);position:absolute;left:0;bottom:calc(100% + 10px);font:500 11px/1 Inter,sans-serif;letter-spacing:0;
+    background:#000;color:#fff;padding:6px 10px;border-radius:999px;white-space:nowrap;pointer-events:none;
+    opacity:0;transform:translateY(5px);transition:opacity .25s ease,transform .35s cubic-bezier(.2,.7,.2,1),background-color .3s}
+  a[data-tip]:is(:hover,:focus-visible,.tip)::after{opacity:1;transform:none}
+  a[data-tip].done::after{background:var(--ac)}
+
+  @media (max-width:800px){
+    .corner{left:20px;bottom:14px;background:rgba(255,255,255,.88);padding:5px 10px;border-radius:999px;margin-left:-10px}
+    .cue{right:20px;bottom:16px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    figure .fx{clip-path:none !important}
+    figure .fx img{scale:1 !important}
+    figure figcaption{opacity:1}
+    .cue i::after,.corner .clock i{animation:none}
+  }
+
 </style>
 </head>
 <body>
@@ -110,7 +180,7 @@ const SITE = {
   intro: `I’m a brand design leader in Amsterdam. I lead Graphic Design for Consumer Brand Experience at Tommy Hilfiger, owning creative direction for every 2D and 3D touchpoint worldwide.`,
   closing: "In ten years I’ve built brand design for Tommy Hilfiger, Calvin Klein and UNIQLO, grown a design function from the ground up, and halved the time it takes global guidelines to reach every region. I studied Styling and Product Design at Academie Artemis.",
   links: [
-    { label: "Projects", href: "https://pieters-new-portfolio.webflow.io/" },
+    { label: "Projects", href: "#index" },   // opens the index of all work
     { label: "LinkedIn", href: "https://www.linkedin.com/in/pieter-broekhoven-8303b3b7/" },
     { label: "pieterbroekhoven@gmail.com", href: "mailto:pieterbroekhoven@gmail.com" }
   ]
@@ -267,6 +337,102 @@ let rz;
 addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(() => { layout(); track(); }); });
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { layout(); track(); });
 layout(); track();
+
+/* ---------- details: wipe reveal, active year, floating title, clock, index, scroll cue, copy email ---------- */
+const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const TITLES = ERAS.flatMap(e => e.rows.flat().map(it => it.title));
+
+/* wrap each image in a box that does the wipe */
+const figs = [...page.querySelectorAll('figure')];
+figs.forEach((f, i) => {
+  const media = f.querySelector('.frame') || f.querySelector('img') || f.querySelector('.ph');
+  const fx = document.createElement('div'); fx.className = 'fx';
+  media.replaceWith(fx); fx.appendChild(media);
+  f.dataset.n = i + 1; f.dataset.title = TITLES[i] || '';
+});
+
+document.body.insertAdjacentHTML('beforeend', `
+  <div class="clabel" id="clabel" aria-hidden="true"></div>
+  <div class="corner"><span class="clock" id="clock"></span><button type="button" class="ibtn" id="ibtn">Index</button></div>
+  <div class="cue" id="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+  <div class="idx" id="idx" role="dialog" aria-modal="true" aria-label="Index of work">
+    <header><span>Index</span><button type="button" id="iclose">Close</button></header><div class="grid" id="igrid"></div></div>`);
+
+/* project title follows the cursor over images */
+const clabel = document.getElementById('clabel');
+if (fine) addEventListener('pointermove', e => {
+  const fig = e.target.closest && e.target.closest('figure');
+  if (fig) {
+    clabel.innerHTML = `<b>${String(fig.dataset.n).padStart(2, '0')}</b>${esc(fig.dataset.title)}`;
+    clabel.style.transform = `translate(${e.clientX + 18}px,${e.clientY + 16}px)`;
+    clabel.classList.add('show');
+  } else clabel.classList.remove('show');
+});
+
+/* Amsterdam clock */
+const clockEl = document.getElementById('clock');
+const tick = () => {
+  const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Amsterdam', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+  clockEl.innerHTML = `Amsterdam ${parts.find(p => p.type === 'hour').value}<i>:</i>${parts.find(p => p.type === 'minute').value}`;
+};
+tick(); setInterval(tick, 10000);
+
+/* index overlay (also opened by the Projects link) */
+const idx = document.getElementById('idx'), igrid = document.getElementById('igrid');
+igrid.innerHTML = figs.map(f => {
+  const img = f.querySelector('img');
+  const th = img ? `<img src="${img.getAttribute('src')}" alt="" loading="lazy">` : `<span>Image to come</span>`;
+  return `<button type="button" class="it" data-n="${f.dataset.n}"><div class="th">${th}</div>${String(f.dataset.n).padStart(2, '0')}<b>${esc(f.dataset.title)}</b></button>`;
+}).join('');
+let lastFocus = null;
+const openIdx = () => { lastFocus = document.activeElement; idx.classList.add('open'); document.documentElement.style.overflow = 'hidden'; document.getElementById('iclose').focus(); };
+const closeIdx = () => { idx.classList.remove('open'); document.documentElement.style.overflow = ''; if (lastFocus) lastFocus.focus({ preventScroll: true }); };
+document.getElementById('ibtn').addEventListener('click', openIdx);
+document.getElementById('iclose').addEventListener('click', closeIdx);
+addEventListener('keydown', e => { if (e.key === 'Escape' && idx.classList.contains('open')) closeIdx(); });
+igrid.addEventListener('click', e => {
+  const b = e.target.closest('.it'); if (!b) return;
+  closeIdx();
+  const r = figs[+b.dataset.n - 1].getBoundingClientRect();
+  scrollTo({ top: scrollY + r.top - innerHeight * 0.4, behavior: reduce ? 'auto' : 'smooth' });
+});
+page.addEventListener('click', e => {
+  const a = e.target.closest('a[href="#index"]');
+  if (a) { e.preventDefault(); openIdx(); }
+});
+
+/* email: hover says "Click to copy", click copies */
+page.querySelectorAll('a[href^="mailto:"]').forEach(a => {
+  a.dataset.tip = 'Click to copy';
+  let tt;
+  a.addEventListener('click', e => {
+    if (!navigator.clipboard) return;            // no clipboard: open the mail app as usual
+    e.preventDefault();
+    navigator.clipboard.writeText(a.getAttribute('href').slice(7)).then(() => {
+      a.dataset.tip = 'Copied to clipboard'; a.classList.add('done', 'tip');
+      clearTimeout(tt);
+      tt = setTimeout(() => { a.classList.remove('done', 'tip'); a.dataset.tip = 'Click to copy'; }, 1800);
+    }, () => { location.href = a.getAttribute('href'); });
+  });
+  a.addEventListener('mouseleave', () => a.classList.remove('tip'));
+});
+
+/* scroll cue + active year pill */
+const cue = document.getElementById('cue');
+let cueTimer = setTimeout(() => { if (scrollY < 10) cue.classList.add('show'); }, 1600);
+const sections = [...page.querySelectorAll('.section')];
+const pills = [...page.querySelectorAll('.chunk .pill')];
+const details = () => {
+  if (scrollY > 40) { clearTimeout(cueTimer); cue.classList.remove('show'); }
+  let era = -1;
+  sections.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * 0.5) era = i; });
+  pills.forEach((p, i) => p.classList.toggle('on', i === era));
+};
+let dTick = false;
+addEventListener('scroll', () => { if (!dTick) { dTick = true; requestAnimationFrame(() => { dTick = false; details(); }); } }, { passive: true });
+details();
+
 }
 </script>
 </body>
